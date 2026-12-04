@@ -1,0 +1,1889 @@
+﻿customer_id,recency,frequency,monetary,r_score,f_score,m_score,rfm_score,segment,city,customer_type
+C00001,35,13,407.02,2,2,2,222,Hibernating,mingecevir,Maaş kartı
+C00003,36,20,628.27,2,3,2,232,At Risk,lenkeran,Maaş kartı
+C00004,11,21,1231.8899999999999,3,3,3,333,Need Attention,gence,Fərdi
+C00005,91,25,1396.48,2,3,3,233,At Risk,baki,Fərdi
+C00006,5,7,120.28999999999999,4,1,1,411,Promising,sirvan,Maaş kartı
+C00007,124,29,1869.91,1,3,4,134,At Risk,mingecevir,Maaş kartı
+C00008,121,26,1440.3,1,3,4,134,At Risk,mingecevir,Maaş kartı
+C00009,7,24,1727.45,4,3,4,434,Potential Loyalists,baki,Maaş kartı
+C00010,243,10,282.03000000000003,1,2,1,121,Hibernating,baki,Maaş kartı
+C00011,93,39,1212.16,2,4,3,243,At Risk,baki,Premium
+C00012,4,46,1705.71,4,4,4,444,Loyal Customers,seki,Maaş kartı
+C00013,27,23,2652.17,2,3,4,234,At Risk,gence,Maaş kartı
+C00014,214,15,336.6,1,2,2,122,Hibernating,lenkeran,Fərdi
+C00015,14,14,588.57,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00016,9,53,1714.21,4,4,4,444,Loyal Customers,baki,Fərdi
+C00018,1,128,4842.98,5,5,5,555,Champions,baki,Fərdi
+C00019,9,2,69.5,4,1,1,411,Promising,lenkeran,Maaş kartı
+C00021,16,57,2131.6,3,5,4,354,Loyal Customers,mingecevir,Premium
+C00022,151,33,1142.33,1,4,3,143,At Risk,baki,Maaş kartı
+C00023,94,62,2031.99,2,5,4,254,Can't Lose Them,sirvan,Maaş kartı
+C00025,295,4,51.949999999999996,1,1,1,111,Hibernating,mingecevir,Premium
+C00026,74,8,273.96000000000004,2,1,1,211,Hibernating,baki,Maaş kartı
+C00027,52,14,1299.17,2,2,3,223,Hibernating,baki,Maaş kartı
+C00029,92,38,2343.69,2,4,4,244,At Risk,baki,Maaş kartı
+C00030,91,51,1743.22,2,4,4,244,At Risk,gence,Fərdi
+C00031,90,11,475.3,2,2,2,222,Hibernating,mingecevir,Fərdi
+C00032,1,4,120.9,5,1,1,511,New Customers,sirvan,Maaş kartı
+C00033,139,38,2027.34,1,4,4,144,At Risk,baki,Maaş kartı
+C00034,2,137,8014.86,5,5,5,555,Champions,baki,Maaş kartı
+C00035,3,3,187.26,5,1,1,511,New Customers,baki,Fərdi
+C00037,6,11,913.61,4,2,3,423,Potential Loyalists,baki,Maaş kartı
+C00038,5,16,537.94,4,2,2,422,Potential Loyalists,baki,Premium
+C00039,37,11,640.98,2,2,2,222,Hibernating,baki,Maaş kartı
+C00040,185,4,64.19,1,1,1,111,Hibernating,gence,Maaş kartı
+C00041,12,72,5010.36,3,5,5,355,Loyal Customers,baki,Fərdi
+C00042,310,5,287.2,1,1,2,112,Hibernating,lenkeran,Maaş kartı
+C00044,3,65,2004.3,5,5,4,554,Champions,baki,Fərdi
+C00045,74,71,2830.21,2,5,5,255,Can't Lose Them,lenkeran,Fərdi
+C00046,33,13,768.6,2,2,3,223,Hibernating,lenkeran,Fərdi
+C00047,3,4,143.45,5,1,1,511,New Customers,baki,Fərdi
+C00048,95,46,1633.77,2,4,4,244,At Risk,baki,Maaş kartı
+C00050,11,15,588.0600000000001,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00051,3,43,1913.89,5,4,4,544,Champions,baki,Maaş kartı
+C00052,132,56,2662.66,1,5,4,154,Can't Lose Them,baki,Fərdi
+C00053,20,18,609.13,3,2,2,322,About to Sleep,mingecevir,Fərdi
+C00054,3,83,3508.4700000000003,5,5,5,555,Champions,gence,Maaş kartı
+C00055,1,96,7457.51,5,5,5,555,Champions,gence,Fərdi
+C00056,7,28,2021.17,4,3,4,434,Potential Loyalists,mingecevir,Maaş kartı
+C00057,96,38,3085.66,2,4,5,245,At Risk,baki,Premium
+C00058,3,21,1138.42,5,3,3,533,Potential Loyalists,sumqayit,Premium
+C00060,2,132,8457.45,5,5,5,555,Champions,baki,Premium
+C00061,1,128,7905.66,5,5,5,555,Champions,gence,Premium
+C00062,44,18,740.17,2,2,3,223,Hibernating,baki,Premium
+C00063,18,19,516.2,3,2,2,322,About to Sleep,sumqayit,Fərdi
+C00064,71,30,3494.63,2,3,5,235,At Risk,mingecevir,Maaş kartı
+C00065,85,32,1421.58,2,3,3,233,At Risk,gence,Maaş kartı
+C00066,3,21,623.66,5,3,2,532,Potential Loyalists,sumqayit,Maaş kartı
+C00067,99,48,2301.32,2,4,4,244,At Risk,sumqayit,Maaş kartı
+C00068,41,17,474.86,2,2,2,222,Hibernating,baki,Maaş kartı
+C00069,232,6,483.73,1,1,2,112,Hibernating,baki,Fərdi
+C00070,2,117,8221.68,5,5,5,555,Champions,baki,Maaş kartı
+C00071,2,44,1860.0,5,4,4,544,Champions,baki,Maaş kartı
+C00072,23,20,789.49,3,3,3,333,Need Attention,baki,Maaş kartı
+C00073,73,50,1146.74,2,4,3,243,At Risk,lenkeran,Premium
+C00074,71,11,365.11,2,2,2,222,Hibernating,baki,Fərdi
+C00075,12,18,803.41,3,2,3,323,About to Sleep,baki,Maaş kartı
+C00076,22,20,599.09,3,3,2,332,Need Attention,baki,Maaş kartı
+C00077,302,3,138.51,1,1,1,111,Hibernating,baki,Fərdi
+C00079,1,14,501.82,5,2,2,522,Potential Loyalists,sumqayit,Maaş kartı
+C00080,1,221,13629.51,5,5,5,555,Champions,mingecevir,Premium
+C00081,51,11,313.61,2,2,2,222,Hibernating,gence,Maaş kartı
+C00082,75,10,608.86,2,2,2,222,Hibernating,baki,Fərdi
+C00083,364,1,41.85,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C00084,12,23,826.62,3,3,3,333,Need Attention,baki,Maaş kartı
+C00085,281,3,152.68,1,1,1,111,Hibernating,baki,Fərdi
+C00086,12,7,231.0,3,1,1,311,About to Sleep,baki,Maaş kartı
+C00087,252,4,316.38,1,1,2,112,Hibernating,gence,Maaş kartı
+C00088,1,9,443.07,5,2,2,522,Potential Loyalists,baki,Fərdi
+C00089,53,6,270.51,2,1,1,211,Hibernating,baki,Premium
+C00090,27,8,690.28,2,1,2,212,Hibernating,baki,Fərdi
+C00091,15,30,1172.37,3,3,3,333,Need Attention,baki,Fərdi
+C00092,3,34,1698.88,5,4,4,544,Champions,gence,Maaş kartı
+C00093,2,23,931.82,5,3,3,533,Potential Loyalists,baki,Fərdi
+C00095,235,6,292.66999999999996,1,1,2,112,Hibernating,baki,Fərdi
+C00097,29,12,707.45,2,2,2,222,Hibernating,baki,Premium
+C00098,238,5,207.4,1,1,1,111,Hibernating,baki,Maaş kartı
+C00099,314,1,66.83,1,1,1,111,Hibernating,baki,Fərdi
+C00100,8,14,594.68,4,2,2,422,Potential Loyalists,sirvan,Maaş kartı
+C00102,1,63,3614.58,5,5,5,555,Champions,gence,Maaş kartı
+C00103,26,8,298.19,2,1,2,212,Hibernating,baki,Maaş kartı
+C00104,4,23,787.89,4,3,3,433,Potential Loyalists,sirvan,Fərdi
+C00105,338,1,29.0,1,1,1,111,Hibernating,mingecevir,Fərdi
+C00106,137,56,1828.92,1,5,4,154,Can't Lose Them,gence,Fərdi
+C00107,89,76,2164.63,2,5,4,254,Can't Lose Them,baki,Premium
+C00110,9,21,678.27,4,3,2,432,Potential Loyalists,seki,Maaş kartı
+C00111,210,6,104.15,1,1,1,111,Hibernating,baki,Fərdi
+C00112,45,14,301.44,2,2,2,222,Hibernating,baki,Fərdi
+C00113,4,34,1979.24,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00114,127,49,2036.6399999999999,1,4,4,144,At Risk,sumqayit,Maaş kartı
+C00115,10,25,1688.75,3,3,4,334,Need Attention,baki,Fərdi
+C00116,4,20,679.72,4,3,2,432,Potential Loyalists,lenkeran,Maaş kartı
+C00119,5,1,14.64,4,1,1,411,Promising,baki,Maaş kartı
+C00120,303,6,602.76,1,1,2,112,Hibernating,sumqayit,Fərdi
+C00121,1,29,1152.71,5,3,3,533,Potential Loyalists,sumqayit,Maaş kartı
+C00122,6,27,1095.31,4,3,3,433,Potential Loyalists,gence,Maaş kartı
+C00123,19,24,819.64,3,3,3,333,Need Attention,baki,Fərdi
+C00124,97,35,1813.93,2,4,4,244,At Risk,baki,Fərdi
+C00125,87,30,2025.29,2,3,4,234,At Risk,baki,Fərdi
+C00127,7,23,1736.41,4,3,4,434,Potential Loyalists,baki,Maaş kartı
+C00128,65,69,2835.34,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00129,6,37,1457.72,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00130,22,17,1224.48,3,2,3,323,About to Sleep,sumqayit,Maaş kartı
+C00131,6,41,1435.92,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00132,328,1,10.6,1,1,1,111,Hibernating,seki,Maaş kartı
+C00133,3,166,13981.43,5,5,5,555,Champions,sumqayit,Fərdi
+C00134,297,7,215.59,1,1,1,111,Hibernating,baki,Maaş kartı
+C00135,11,2,39.3,3,1,1,311,About to Sleep,sumqayit,Fərdi
+C00136,311,4,95.3,1,1,1,111,Hibernating,baki,Fərdi
+C00137,310,3,57.589999999999996,1,1,1,111,Hibernating,sirvan,Fərdi
+C00138,5,10,497.02,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00139,216,18,546.98,1,2,2,122,Hibernating,mingecevir,Fərdi
+C00140,1,90,5321.68,5,5,5,555,Champions,baki,Premium
+C00141,45,19,1374.04,2,2,3,223,Hibernating,baki,Maaş kartı
+C00142,1,151,14240.32,5,5,5,555,Champions,baki,Premium
+C00143,5,7,215.03,4,1,1,411,Promising,sirvan,Maaş kartı
+C00144,22,4,190.05,3,1,1,311,About to Sleep,sumqayit,Fərdi
+C00145,1,42,2445.74,5,4,4,544,Champions,baki,Fərdi
+C00146,2,156,16652.45,5,5,5,555,Champions,baki,Maaş kartı
+C00147,13,35,1729.02,3,4,4,344,Loyal Customers,baki,Fərdi
+C00148,72,8,163.78,2,1,1,211,Hibernating,sumqayit,Maaş kartı
+C00149,8,84,4676.73,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00150,160,26,712.84,1,3,2,132,At Risk,baki,Fərdi
+C00151,161,34,958.08,1,4,3,143,At Risk,lenkeran,Fərdi
+C00152,80,24,568.39,2,3,2,232,At Risk,seki,Fərdi
+C00154,1,33,1918.11,5,4,4,544,Champions,sumqayit,Maaş kartı
+C00155,44,5,145.64,2,1,1,211,Hibernating,baki,Maaş kartı
+C00156,78,54,2765.06,2,5,5,255,Can't Lose Them,gence,Maaş kartı
+C00157,165,21,643.43,1,3,2,132,At Risk,baki,Maaş kartı
+C00158,35,9,266.19,2,2,1,221,Hibernating,gence,Fərdi
+C00159,5,20,747.8299999999999,4,3,3,433,Potential Loyalists,gence,Fərdi
+C00160,289,3,98.69999999999999,1,1,1,111,Hibernating,mingecevir,Maaş kartı
+C00162,278,4,75.32,1,1,1,111,Hibernating,seki,Maaş kartı
+C00164,7,15,670.5699999999999,4,2,2,422,Potential Loyalists,baki,Fərdi
+C00165,6,80,7380.06,4,5,5,455,Loyal Customers,sumqayit,Maaş kartı
+C00166,1,60,2385.11,5,5,4,554,Champions,baki,Fərdi
+C00167,9,1,13.38,4,1,1,411,Promising,lenkeran,Maaş kartı
+C00168,4,18,279.02,4,2,1,421,Potential Loyalists,lenkeran,Maaş kartı
+C00169,15,18,636.69,3,2,2,322,About to Sleep,baki,Fərdi
+C00170,4,9,221.15,4,2,1,421,Potential Loyalists,sirvan,Maaş kartı
+C00172,101,50,2299.49,2,4,4,244,At Risk,baki,Fərdi
+C00173,9,86,6205.52,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00174,8,65,2562.37,4,5,4,454,Loyal Customers,sirvan,Maaş kartı
+C00175,4,83,9160.85,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00177,70,55,3903.03,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00178,24,24,639.4,3,3,2,332,Need Attention,sirvan,Maaş kartı
+C00179,261,9,796.0500000000001,1,2,3,123,Hibernating,seki,Fərdi
+C00180,7,53,1765.16,4,4,4,444,Loyal Customers,mingecevir,Fərdi
+C00181,16,51,1790.25,3,4,4,344,Loyal Customers,seki,Maaş kartı
+C00182,204,7,179.65,1,1,1,111,Hibernating,seki,Maaş kartı
+C00183,8,14,1174.35,4,2,3,423,Potential Loyalists,baki,Maaş kartı
+C00184,15,21,618.17,3,3,2,332,Need Attention,baki,Maaş kartı
+C00185,8,120,8178.95,4,5,5,455,Loyal Customers,mingecevir,Maaş kartı
+C00186,9,21,679.76,4,3,2,432,Potential Loyalists,gence,Fərdi
+C00187,3,60,2166.92,5,5,4,554,Champions,baki,Maaş kartı
+C00188,80,56,5593.89,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00189,3,10,779.37,5,2,3,523,Potential Loyalists,mingecevir,Fərdi
+C00191,26,3,92.02000000000001,2,1,1,211,Hibernating,sirvan,Maaş kartı
+C00192,5,72,6015.78,4,5,5,455,Loyal Customers,baki,Premium
+C00193,205,9,312.0,1,2,2,122,Hibernating,baki,Fərdi
+C00194,99,32,831.87,2,3,3,233,At Risk,lenkeran,Maaş kartı
+C00195,9,37,2760.17,3,4,5,345,Loyal Customers,baki,Fərdi
+C00196,112,22,1265.7,2,3,3,233,At Risk,baki,Fərdi
+C00197,20,25,1908.1,3,3,4,334,Need Attention,sumqayit,Maaş kartı
+C00198,15,9,191.17,3,2,1,321,About to Sleep,seki,Maaş kartı
+C00199,126,51,2097.23,1,4,4,144,At Risk,baki,Maaş kartı
+C00200,77,49,2009.08,2,4,4,244,At Risk,baki,Maaş kartı
+C00201,101,56,3528.17,2,5,5,255,Can't Lose Them,mingecevir,Maaş kartı
+C00202,85,131,4548.47,2,5,5,255,Can't Lose Them,sirvan,Fərdi
+C00203,34,12,435.79,2,2,2,222,Hibernating,baki,Fərdi
+C00204,124,31,1130.79,1,3,3,133,At Risk,baki,Fərdi
+C00205,5,48,2780.35,4,4,5,445,Loyal Customers,baki,Fərdi
+C00206,3,41,1641.0,5,4,4,544,Champions,baki,Fərdi
+C00207,1,87,4778.39,5,5,5,555,Champions,baki,Premium
+C00208,14,16,1015.64,3,2,3,323,About to Sleep,gence,Maaş kartı
+C00209,296,7,193.66,1,1,1,111,Hibernating,baki,Fərdi
+C00210,18,24,1284.1,3,3,3,333,Need Attention,baki,Fərdi
+C00211,3,26,1034.35,5,3,3,533,Potential Loyalists,gence,Maaş kartı
+C00212,95,37,1610.3899999999999,2,4,4,244,At Risk,sumqayit,Fərdi
+C00213,5,41,1959.91,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00214,82,24,1020.96,2,3,3,233,At Risk,lenkeran,Maaş kartı
+C00215,42,7,226.42000000000002,2,1,1,211,Hibernating,gence,Fərdi
+C00216,161,19,1100.58,1,2,3,123,Hibernating,gence,Maaş kartı
+C00217,8,28,1422.45,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C00218,292,3,149.75,1,1,1,111,Hibernating,baki,Fərdi
+C00219,285,13,268.02,1,2,1,121,Hibernating,seki,Fərdi
+C00220,127,67,3385.5699999999997,1,5,5,155,Can't Lose Them,baki,Maaş kartı
+C00221,108,61,3271.42,2,5,5,255,Can't Lose Them,baki,Fərdi
+C00222,1,81,6058.5199999999995,5,5,5,555,Champions,baki,Maaş kartı
+C00223,3,25,853.65,5,3,3,533,Potential Loyalists,gence,Fərdi
+C00224,134,6,111.83,1,1,1,111,Hibernating,sirvan,Maaş kartı
+C00225,5,35,1532.03,4,4,4,444,Loyal Customers,baki,Fərdi
+C00226,4,58,1780.47,4,5,4,454,Loyal Customers,seki,Fərdi
+C00227,3,11,339.16,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C00228,8,12,485.65999999999997,4,2,2,422,Potential Loyalists,sumqayit,Maaş kartı
+C00229,200,11,502.94,1,2,2,122,Hibernating,gence,Maaş kartı
+C00230,2,36,1761.35,5,4,4,544,Champions,baki,Fərdi
+C00231,3,22,1205.16,5,3,3,533,Potential Loyalists,baki,Fərdi
+C00232,5,24,1400.43,4,3,3,433,Potential Loyalists,baki,Fərdi
+C00234,70,43,1996.4099999999999,2,4,4,244,At Risk,sumqayit,Maaş kartı
+C00235,135,36,1558.21,1,4,4,144,At Risk,sirvan,Fərdi
+C00236,9,52,1293.21,3,4,3,343,Loyal Customers,lenkeran,Maaş kartı
+C00237,11,43,1700.29,3,4,4,344,Loyal Customers,baki,Fərdi
+C00238,23,14,275.65999999999997,3,2,1,321,About to Sleep,mingecevir,Maaş kartı
+C00239,200,4,78.82000000000001,1,1,1,111,Hibernating,baki,Fərdi
+C00240,152,30,2191.95,1,3,4,134,At Risk,baki,Premium
+C00241,9,58,1864.29,3,5,4,354,Loyal Customers,lenkeran,Maaş kartı
+C00242,117,47,2152.27,2,4,4,244,At Risk,mingecevir,Maaş kartı
+C00243,1,160,12498.12,5,5,5,555,Champions,baki,Maaş kartı
+C00244,28,13,495.03999999999996,2,2,2,222,Hibernating,sumqayit,Maaş kartı
+C00245,3,18,565.15,5,2,2,522,Potential Loyalists,sumqayit,Maaş kartı
+C00246,64,54,1169.47,2,5,3,253,Can't Lose Them,lenkeran,Maaş kartı
+C00248,1,65,5152.51,5,5,5,555,Champions,baki,Fərdi
+C00249,329,2,37.12,1,1,1,111,Hibernating,baki,Fərdi
+C00250,1,71,4245.4800000000005,5,5,5,555,Champions,baki,Fərdi
+C00251,7,23,1154.57,4,3,3,433,Potential Loyalists,gence,Fərdi
+C00252,112,30,647.01,2,3,2,232,At Risk,lenkeran,Maaş kartı
+C00253,3,8,352.04,5,1,2,512,New Customers,baki,Maaş kartı
+C00254,5,47,2922.5499999999997,4,4,5,445,Loyal Customers,baki,Fərdi
+C00255,1,27,960.97,5,3,3,533,Potential Loyalists,baki,Fərdi
+C00256,2,51,1640.59,5,4,4,544,Champions,mingecevir,Maaş kartı
+C00257,91,78,3169.62,2,5,5,255,Can't Lose Them,lenkeran,Fərdi
+C00258,59,21,428.90999999999997,2,3,2,232,At Risk,baki,Maaş kartı
+C00259,278,4,193.31,1,1,1,111,Hibernating,baki,Maaş kartı
+C00260,15,30,842.26,3,3,3,333,Need Attention,sumqayit,Maaş kartı
+C00261,1,58,2119.49,5,5,4,554,Champions,baki,Maaş kartı
+C00262,14,29,1204.26,3,3,3,333,Need Attention,lenkeran,Fərdi
+C00263,8,10,518.56,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00264,4,15,1364.1,4,2,3,423,Potential Loyalists,baki,Fərdi
+C00265,3,90,8549.95,5,5,5,555,Champions,seki,Premium
+C00266,66,57,2587.67,2,5,4,254,Can't Lose Them,baki,Maaş kartı
+C00267,330,2,96.87,1,1,1,111,Hibernating,baki,Fərdi
+C00268,43,21,1234.19,2,3,3,233,At Risk,baki,Maaş kartı
+C00270,14,19,1476.8,3,2,4,324,About to Sleep,baki,Maaş kartı
+C00271,84,59,4512.53,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00272,4,4,67.25999999999999,4,1,1,411,Promising,baki,Maaş kartı
+C00273,15,52,1628.27,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C00274,241,12,521.0600000000001,1,2,2,122,Hibernating,sumqayit,Maaş kartı
+C00275,1,38,1699.8700000000001,5,4,4,544,Champions,gence,Maaş kartı
+C00276,9,28,1320.83,3,3,3,333,Need Attention,baki,Fərdi
+C00277,25,18,685.39,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00278,1,8,282.96000000000004,5,1,1,511,New Customers,baki,Maaş kartı
+C00279,2,67,2982.1,5,5,5,555,Champions,seki,Fərdi
+C00280,1,210,6203.14,5,5,5,555,Champions,lenkeran,Premium
+C00281,5,33,1815.58,4,4,4,444,Loyal Customers,baki,Fərdi
+C00282,12,4,107.16,3,1,1,311,About to Sleep,baki,Maaş kartı
+C00283,112,9,646.01,2,2,2,222,Hibernating,baki,Fərdi
+C00284,113,29,1284.24,2,3,3,233,At Risk,baki,Fərdi
+C00285,99,54,2355.08,2,5,4,254,Can't Lose Them,sumqayit,Fərdi
+C00286,120,47,2672.37,1,4,4,144,At Risk,baki,Maaş kartı
+C00287,9,10,426.65999999999997,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00288,10,30,1980.24,3,3,4,334,Need Attention,baki,Fərdi
+C00289,74,12,446.04,2,2,2,222,Hibernating,sumqayit,Maaş kartı
+C00290,18,32,2776.9,3,3,5,335,Need Attention,baki,Premium
+C00291,79,15,432.07,2,2,2,222,Hibernating,lenkeran,Maaş kartı
+C00292,134,13,430.12,1,2,2,122,Hibernating,baki,Maaş kartı
+C00293,4,68,3228.48,4,5,5,455,Loyal Customers,seki,Fərdi
+C00294,30,11,1066.4299999999998,2,2,3,223,Hibernating,baki,Fərdi
+C00295,6,148,4127.23,4,5,5,455,Loyal Customers,lenkeran,Fərdi
+C00296,87,13,493.49,2,2,2,222,Hibernating,seki,Fərdi
+C00297,289,2,83.61,1,1,1,111,Hibernating,sirvan,Maaş kartı
+C00298,98,21,797.48,2,3,3,233,At Risk,lenkeran,Fərdi
+C00299,3,33,1166.41,5,4,3,543,Champions,mingecevir,Maaş kartı
+C00300,14,27,1261.52,3,3,3,333,Need Attention,gence,Fərdi
+C00301,4,30,877.88,4,3,3,433,Potential Loyalists,mingecevir,Fərdi
+C00302,228,9,424.58,1,2,2,122,Hibernating,baki,Fərdi
+C00303,135,39,1224.21,1,4,3,143,At Risk,sumqayit,Fərdi
+C00304,217,10,261.56,1,2,1,121,Hibernating,baki,Maaş kartı
+C00305,2,102,2550.93,5,5,4,554,Champions,lenkeran,Maaş kartı
+C00306,23,3,96.97,3,1,1,311,About to Sleep,baki,Fərdi
+C00307,82,39,2616.93,2,4,4,244,At Risk,baki,Maaş kartı
+C00308,206,12,595.3000000000001,1,2,2,122,Hibernating,gence,Fərdi
+C00309,14,83,6640.12,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C00310,318,2,110.97999999999999,1,1,1,111,Hibernating,baki,Maaş kartı
+C00311,334,3,132.3,1,1,1,111,Hibernating,baki,Fərdi
+C00312,214,12,500.43,1,2,2,122,Hibernating,baki,Maaş kartı
+C00313,4,44,2210.06,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00314,4,31,939.25,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C00316,17,27,1349.74,3,3,3,333,Need Attention,baki,Fərdi
+C00317,8,33,1980.13,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00318,40,17,1122.04,2,2,3,223,Hibernating,gence,Fərdi
+C00319,329,1,5.03,1,1,1,111,Hibernating,baki,Fərdi
+C00320,7,81,4714.79,4,5,5,455,Loyal Customers,sirvan,Maaş kartı
+C00321,76,28,1211.74,2,3,3,233,At Risk,seki,Fərdi
+C00322,1,6,254.86,5,1,1,511,New Customers,baki,Fərdi
+C00323,12,22,1129.26,3,3,3,333,Need Attention,baki,Maaş kartı
+C00326,140,26,1152.14,1,3,3,133,At Risk,gence,Maaş kartı
+C00327,205,6,119.11,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C00328,7,26,940.3299999999999,4,3,3,433,Potential Loyalists,sumqayit,Maaş kartı
+C00329,8,17,458.38,4,2,2,422,Potential Loyalists,gence,Maaş kartı
+C00330,8,20,583.77,4,3,2,432,Potential Loyalists,baki,Fərdi
+C00331,4,4,105.63,4,1,1,411,Promising,gence,Maaş kartı
+C00332,4,16,969.96,4,2,3,423,Potential Loyalists,baki,Fərdi
+C00333,282,4,65.27,1,1,1,111,Hibernating,gence,Fərdi
+C00334,3,65,1428.3999999999999,5,5,4,554,Champions,lenkeran,Premium
+C00335,1,16,480.52,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C00336,2,4,76.28999999999999,5,1,1,511,New Customers,sumqayit,Maaş kartı
+C00337,1,154,13396.94,5,5,5,555,Champions,baki,Maaş kartı
+C00338,33,16,1028.63,2,2,3,223,Hibernating,gence,Maaş kartı
+C00339,21,5,201.18,3,1,1,311,About to Sleep,baki,Fərdi
+C00340,20,16,964.4200000000001,3,2,3,323,About to Sleep,sirvan,Maaş kartı
+C00341,12,25,2326.85,3,3,4,334,Need Attention,baki,Premium
+C00342,88,38,2324.74,2,4,4,244,At Risk,sirvan,Premium
+C00343,11,19,529.33,3,3,2,332,Need Attention,lenkeran,Maaş kartı
+C00344,21,12,281.94,3,2,1,321,About to Sleep,sumqayit,Maaş kartı
+C00345,1,36,2011.31,5,4,4,544,Champions,mingecevir,Fərdi
+C00346,1,57,4525.9400000000005,5,5,5,555,Champions,mingecevir,Premium
+C00347,1,52,2826.02,5,4,5,545,Champions,sirvan,Maaş kartı
+C00348,5,27,1203.0,4,3,3,433,Potential Loyalists,baki,Fərdi
+C00349,53,19,467.1,2,3,2,232,At Risk,sumqayit,Fərdi
+C00350,4,158,16203.81,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00351,36,7,157.26,2,1,1,211,Hibernating,sumqayit,Premium
+C00352,85,43,1516.6200000000001,2,4,4,244,At Risk,baki,Fərdi
+C00353,5,18,632.97,4,2,2,422,Potential Loyalists,sumqayit,Maaş kartı
+C00354,130,54,1939.1200000000001,1,5,4,154,Can't Lose Them,sumqayit,Fərdi
+C00355,31,7,154.31,2,1,1,211,Hibernating,baki,Maaş kartı
+C00356,1,44,3302.48,5,4,5,545,Champions,sumqayit,Fərdi
+C00358,17,3,30.16,3,1,1,311,About to Sleep,mingecevir,Fərdi
+C00359,2,105,7254.44,5,5,5,555,Champions,baki,Premium
+C00361,112,56,1458.57,2,5,4,254,Can't Lose Them,sirvan,Fərdi
+C00362,5,33,2387.37,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00363,8,28,739.28,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C00364,5,44,1961.14,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00365,3,45,2059.16,5,4,4,544,Champions,gence,Maaş kartı
+C00366,17,22,1165.96,3,3,3,333,Need Attention,baki,Fərdi
+C00367,1,18,1048.6100000000001,5,2,3,523,Potential Loyalists,mingecevir,Maaş kartı
+C00368,16,20,1023.53,3,3,3,333,Need Attention,gence,Fərdi
+C00369,19,19,801.74,3,3,3,333,Need Attention,baki,Fərdi
+C00370,24,38,1854.29,3,4,4,344,Loyal Customers,seki,Fərdi
+C00372,75,61,3067.16,2,5,5,255,Can't Lose Them,baki,Fərdi
+C00373,5,16,612.05,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00374,189,11,373.85,1,2,2,122,Hibernating,baki,Maaş kartı
+C00375,78,11,483.05,2,2,2,222,Hibernating,baki,Fərdi
+C00376,233,11,429.28,1,2,2,122,Hibernating,baki,Fərdi
+C00377,11,11,232.51,3,2,1,321,About to Sleep,sirvan,Maaş kartı
+C00378,46,17,764.37,2,2,3,223,Hibernating,baki,Fərdi
+C00379,312,2,87.47,1,1,1,111,Hibernating,baki,Fərdi
+C00380,157,30,1041.85,1,3,3,133,At Risk,gence,Maaş kartı
+C00381,18,33,1352.04,3,4,3,343,Loyal Customers,sumqayit,Premium
+C00382,5,76,4242.97,4,5,5,455,Loyal Customers,sirvan,Fərdi
+C00383,2,102,4585.11,5,5,5,555,Champions,mingecevir,Premium
+C00384,20,18,850.13,3,2,3,323,About to Sleep,baki,Premium
+C00385,2,127,10621.27,5,5,5,555,Champions,baki,Fərdi
+C00386,85,48,2429.47,2,4,4,244,At Risk,sirvan,Fərdi
+C00387,2,8,355.15000000000003,5,1,2,512,New Customers,gence,Maaş kartı
+C00388,257,8,199.17,1,1,1,111,Hibernating,sirvan,Fərdi
+C00389,243,6,154.52,1,1,1,111,Hibernating,baki,Fərdi
+C00390,5,52,1380.1599999999999,4,4,3,443,Loyal Customers,lenkeran,Fərdi
+C00391,1,22,876.83,5,3,3,533,Potential Loyalists,gence,Maaş kartı
+C00392,9,16,1030.49,3,2,3,323,About to Sleep,baki,Maaş kartı
+C00393,9,11,342.46,3,2,2,322,About to Sleep,sumqayit,Maaş kartı
+C00395,127,23,756.5,1,3,3,133,At Risk,baki,Maaş kartı
+C00396,346,2,48.24,1,1,1,111,Hibernating,baki,Maaş kartı
+C00397,200,17,363.54,1,2,2,122,Hibernating,lenkeran,Maaş kartı
+C00398,4,13,450.36,4,2,2,422,Potential Loyalists,baki,Fərdi
+C00399,2,6,586.95,5,1,2,512,New Customers,baki,Maaş kartı
+C00400,7,13,475.74,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00402,8,24,588.14,4,3,2,432,Potential Loyalists,seki,Maaş kartı
+C00403,14,48,1589.51,3,4,4,344,Loyal Customers,mingecevir,Fərdi
+C00404,123,47,2417.12,1,4,4,144,At Risk,baki,Fərdi
+C00405,20,32,1650.47,3,3,4,334,Need Attention,sirvan,Premium
+C00406,21,3,33.5,3,1,1,311,About to Sleep,seki,Fərdi
+C00407,6,23,1027.92,4,3,3,433,Potential Loyalists,baki,Fərdi
+C00408,295,1,40.0,1,1,1,111,Hibernating,lenkeran,Fərdi
+C00409,41,22,515.57,2,3,2,232,At Risk,baki,Maaş kartı
+C00410,139,53,2296.2599999999998,1,4,4,144,At Risk,sirvan,Maaş kartı
+C00411,8,13,340.15999999999997,4,2,2,422,Potential Loyalists,gence,Maaş kartı
+C00412,128,31,1324.06,1,3,3,133,At Risk,gence,Fərdi
+C00413,291,2,20.4,1,1,1,111,Hibernating,baki,Maaş kartı
+C00414,11,32,830.35,3,3,3,333,Need Attention,seki,Maaş kartı
+C00415,191,14,609.77,1,2,2,122,Hibernating,baki,Maaş kartı
+C00416,1,250,18632.53,5,5,5,555,Champions,baki,Premium
+C00417,8,10,204.0,4,2,1,421,Potential Loyalists,baki,Maaş kartı
+C00418,202,6,623.94,1,1,2,112,Hibernating,mingecevir,Maaş kartı
+C00419,21,17,787.94,3,2,3,323,About to Sleep,baki,Fərdi
+C00420,4,37,851.92,4,4,3,443,Loyal Customers,seki,Maaş kartı
+C00421,7,109,6260.2699999999995,4,5,5,455,Loyal Customers,gence,Premium
+C00422,25,17,1164.18,3,2,3,323,About to Sleep,baki,Maaş kartı
+C00423,344,1,18.71,1,1,1,111,Hibernating,baki,Maaş kartı
+C00424,3,86,2949.22,5,5,5,555,Champions,baki,Fərdi
+C00425,36,13,189.37,2,2,1,221,Hibernating,sumqayit,Maaş kartı
+C00426,15,20,721.86,3,3,2,332,Need Attention,lenkeran,Fərdi
+C00427,24,52,2213.89,3,4,4,344,Loyal Customers,baki,Fərdi
+C00428,161,11,254.5,1,2,1,121,Hibernating,lenkeran,Fərdi
+C00429,15,28,745.23,3,3,3,333,Need Attention,baki,Fərdi
+C00430,290,2,55.36,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C00431,2,45,1589.62,5,4,4,544,Champions,seki,Maaş kartı
+C00432,2,40,2270.57,5,4,4,544,Champions,mingecevir,Maaş kartı
+C00433,61,7,230.91,2,1,1,211,Hibernating,gence,Fərdi
+C00434,79,67,1650.2,2,5,4,254,Can't Lose Them,lenkeran,Maaş kartı
+C00435,6,13,264.13,4,2,1,421,Potential Loyalists,baki,Maaş kartı
+C00436,37,27,1228.21,2,3,3,233,At Risk,baki,Premium
+C00437,1,29,1525.08,5,3,4,534,Potential Loyalists,baki,Fərdi
+C00438,1,102,3986.57,5,5,5,555,Champions,baki,Maaş kartı
+C00439,4,18,426.21000000000004,4,2,2,422,Potential Loyalists,mingecevir,Premium
+C00440,1,103,8192.24,5,5,5,555,Champions,gence,Premium
+C00441,19,41,1793.6,3,4,4,344,Loyal Customers,lenkeran,Maaş kartı
+C00442,161,28,1757.52,1,3,4,134,At Risk,baki,Fərdi
+C00443,1,123,7322.650000000001,5,5,5,555,Champions,gence,Fərdi
+C00444,19,24,1784.63,3,3,4,334,Need Attention,baki,Premium
+C00445,1,76,4898.37,5,5,5,555,Champions,baki,Maaş kartı
+C00446,77,44,1739.97,2,4,4,244,At Risk,gence,Fərdi
+C00447,2,40,2508.86,5,4,4,544,Champions,sirvan,Fərdi
+C00448,85,23,1634.69,2,3,4,234,At Risk,sumqayit,Fərdi
+C00449,4,53,2039.28,4,4,4,444,Loyal Customers,baki,Fərdi
+C00450,14,24,808.6,3,3,3,333,Need Attention,sumqayit,Maaş kartı
+C00451,124,14,335.37,1,2,2,122,Hibernating,baki,Maaş kartı
+C00452,89,48,1322.98,2,4,3,243,At Risk,seki,Fərdi
+C00453,29,26,859.9,2,3,3,233,At Risk,gence,Maaş kartı
+C00454,119,16,425.84,2,2,2,222,Hibernating,baki,Fərdi
+C00455,7,69,6283.2,4,5,5,455,Loyal Customers,baki,Fərdi
+C00456,7,2,302.18,4,1,2,412,Promising,baki,Maaş kartı
+C00457,261,6,138.29,1,1,1,111,Hibernating,sirvan,Maaş kartı
+C00458,18,21,906.36,3,3,3,333,Need Attention,baki,Fərdi
+C00459,64,12,409.21999999999997,2,2,2,222,Hibernating,mingecevir,Fərdi
+C00460,217,12,560.15,1,2,2,122,Hibernating,gence,Premium
+C00461,5,86,3859.89,4,5,5,455,Loyal Customers,sumqayit,Maaş kartı
+C00462,7,48,1490.56,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C00463,72,67,1988.54,2,5,4,254,Can't Lose Them,sirvan,Maaş kartı
+C00464,3,27,790.97,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C00465,233,6,255.49,1,1,1,111,Hibernating,sumqayit,Fərdi
+C00466,9,29,1029.15,3,3,3,333,Need Attention,gence,Maaş kartı
+C00467,4,81,5552.07,4,5,5,455,Loyal Customers,gence,Premium
+C00468,9,83,2769.91,3,5,5,355,Loyal Customers,sirvan,Maaş kartı
+C00469,4,10,341.78000000000003,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00470,14,29,1408.78,3,3,3,333,Need Attention,baki,Maaş kartı
+C00471,10,10,405.05,3,2,2,322,About to Sleep,baki,Fərdi
+C00472,30,23,538.48,2,3,2,232,At Risk,baki,Fərdi
+C00473,7,30,1192.03,4,3,3,433,Potential Loyalists,baki,Fərdi
+C00474,8,11,263.23,4,2,1,421,Potential Loyalists,baki,Maaş kartı
+C00475,19,7,375.92,3,1,2,312,About to Sleep,baki,Fərdi
+C00476,8,1,67.93,4,1,1,411,Promising,baki,Fərdi
+C00477,1,47,2004.75,5,4,4,544,Champions,baki,Fərdi
+C00478,8,78,4654.49,4,5,5,455,Loyal Customers,sumqayit,Fərdi
+C00479,347,2,60.01,1,1,1,111,Hibernating,gence,Maaş kartı
+C00480,103,43,2385.8,2,4,4,244,At Risk,baki,Fərdi
+C00481,2,51,4863.17,5,4,5,545,Champions,baki,Fərdi
+C00482,2,112,12962.25,5,5,5,555,Champions,baki,Maaş kartı
+C00483,282,10,303.2,1,2,2,122,Hibernating,sumqayit,Fərdi
+C00484,94,26,1218.51,2,3,3,233,At Risk,baki,Fərdi
+C00485,7,66,3250.1,4,5,5,455,Loyal Customers,baki,Fərdi
+C00486,332,2,48.66,1,1,1,111,Hibernating,baki,Fərdi
+C00487,37,13,408.03,2,2,2,222,Hibernating,baki,Fərdi
+C00489,121,71,3138.79,1,5,5,155,Can't Lose Them,sumqayit,Fərdi
+C00490,2,72,3801.29,5,5,5,555,Champions,sumqayit,Premium
+C00491,2,218,7739.08,5,5,5,555,Champions,gence,Fərdi
+C00492,72,2,55.58,2,1,1,211,Hibernating,gence,Maaş kartı
+C00493,4,44,3560.08,4,4,5,445,Loyal Customers,gence,Premium
+C00494,114,15,1064.62,2,2,3,223,Hibernating,baki,Fərdi
+C00495,28,39,1292.94,2,4,3,243,At Risk,mingecevir,Fərdi
+C00496,17,19,717.8000000000001,3,3,2,332,Need Attention,sumqayit,Fərdi
+C00497,34,13,473.16,2,2,2,222,Hibernating,baki,Fərdi
+C00498,21,10,610.8,3,2,2,322,About to Sleep,sumqayit,Maaş kartı
+C00499,5,67,3016.2000000000003,4,5,5,455,Loyal Customers,baki,Premium
+C00500,7,49,1798.73,4,4,4,444,Loyal Customers,baki,Fərdi
+C00501,21,24,627.63,3,3,2,332,Need Attention,gence,Fərdi
+C00502,22,15,455.16,3,2,2,322,About to Sleep,seki,Fərdi
+C00503,5,103,3055.69,4,5,5,455,Loyal Customers,seki,Premium
+C00504,1,93,8813.06,5,5,5,555,Champions,baki,Fərdi
+C00505,1,51,1982.43,5,4,4,544,Champions,sumqayit,Fərdi
+C00506,132,36,1066.98,1,4,3,143,At Risk,mingecevir,Maaş kartı
+C00507,11,55,2407.82,3,5,4,354,Loyal Customers,baki,Maaş kartı
+C00508,8,105,4460.45,4,5,5,455,Loyal Customers,lenkeran,Fərdi
+C00509,78,72,3418.61,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00510,2,95,7054.96,5,5,5,555,Champions,baki,Premium
+C00511,4,150,15244.65,4,5,5,455,Loyal Customers,baki,Premium
+C00513,11,13,763.8100000000001,3,2,3,323,About to Sleep,baki,Maaş kartı
+C00514,15,19,1276.13,3,3,3,333,Need Attention,baki,Maaş kartı
+C00515,6,19,597.15,4,3,2,432,Potential Loyalists,baki,Maaş kartı
+C00516,83,5,96.19,2,1,1,211,Hibernating,baki,Fərdi
+C00517,155,17,1586.58,1,2,4,124,Hibernating,baki,Maaş kartı
+C00518,200,12,622.96,1,2,2,122,Hibernating,mingecevir,Maaş kartı
+C00519,9,39,2282.71,3,4,4,344,Loyal Customers,baki,Fərdi
+C00520,30,12,306.34,2,2,2,222,Hibernating,lenkeran,Fərdi
+C00521,253,7,81.98,1,1,1,111,Hibernating,lenkeran,Fərdi
+C00522,2,40,2469.46,5,4,4,544,Champions,baki,Fərdi
+C00523,35,16,540.25,2,2,2,222,Hibernating,baki,Maaş kartı
+C00524,14,24,660.79,3,3,2,332,Need Attention,sumqayit,Fərdi
+C00525,290,4,181.52,1,1,1,111,Hibernating,baki,Maaş kartı
+C00526,20,26,1051.57,3,3,3,333,Need Attention,baki,Maaş kartı
+C00527,3,169,10760.31,5,5,5,555,Champions,sirvan,Maaş kartı
+C00528,3,44,2659.75,5,4,4,544,Champions,sirvan,Fərdi
+C00529,16,21,1415.68,3,3,3,333,Need Attention,mingecevir,Maaş kartı
+C00530,7,62,4634.2,4,5,5,455,Loyal Customers,baki,Premium
+C00531,2,203,9508.72,5,5,5,555,Champions,gence,Premium
+C00532,14,30,1339.38,3,3,3,333,Need Attention,gence,Fərdi
+C00533,39,16,456.97,2,2,2,222,Hibernating,baki,Maaş kartı
+C00534,39,17,1180.23,2,2,3,223,Hibernating,gence,Maaş kartı
+C00535,1,21,787.79,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C00536,15,3,174.39000000000001,3,1,1,311,About to Sleep,baki,Fərdi
+C00537,2,25,649.28,5,3,2,532,Potential Loyalists,sumqayit,Maaş kartı
+C00538,2,194,8193.97,5,5,5,555,Champions,baki,Fərdi
+C00539,1,76,2147.07,5,5,4,554,Champions,baki,Maaş kartı
+C00540,192,8,193.22,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C00541,1,130,5338.52,5,5,5,555,Champions,sirvan,Premium
+C00543,8,28,646.74,4,3,2,432,Potential Loyalists,lenkeran,Maaş kartı
+C00544,7,26,1179.35,4,3,3,433,Potential Loyalists,sirvan,Maaş kartı
+C00545,30,16,732.2199999999999,2,2,3,223,Hibernating,baki,Fərdi
+C00546,1,59,5337.35,5,5,5,555,Champions,baki,Premium
+C00547,10,21,885.14,3,3,3,333,Need Attention,baki,Maaş kartı
+C00548,302,5,99.23000000000002,1,1,1,111,Hibernating,baki,Maaş kartı
+C00549,96,72,3719.33,2,5,5,255,Can't Lose Them,mingecevir,Maaş kartı
+C00550,2,7,112.34,5,1,1,511,New Customers,baki,Maaş kartı
+C00551,5,133,11936.06,4,5,5,455,Loyal Customers,baki,Fərdi
+C00552,7,9,451.11,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00553,3,106,7297.35,5,5,5,555,Champions,baki,Maaş kartı
+C00554,101,29,1000.9000000000001,2,3,3,233,At Risk,seki,Fərdi
+C00555,2,6,122.68,5,1,1,511,New Customers,baki,Fərdi
+C00556,7,3,130.3,4,1,1,411,Promising,baki,Fərdi
+C00557,21,11,379.78999999999996,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00558,226,5,153.96,1,1,1,111,Hibernating,baki,Fərdi
+C00559,1,11,567.44,5,2,2,522,Potential Loyalists,sumqayit,Maaş kartı
+C00560,113,33,1732.39,2,4,4,244,At Risk,baki,Maaş kartı
+C00561,6,22,854.99,4,3,3,433,Potential Loyalists,baki,Fərdi
+C00562,2,26,1389.52,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C00563,295,7,94.47,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C00564,78,29,1151.84,2,3,3,233,At Risk,gence,Fərdi
+C00565,30,37,1346.1100000000001,2,4,3,243,At Risk,gence,Fərdi
+C00566,3,77,4113.81,5,5,5,555,Champions,gence,Maaş kartı
+C00567,4,15,547.62,4,2,2,422,Potential Loyalists,mingecevir,Maaş kartı
+C00568,1,23,1840.84,5,3,4,534,Potential Loyalists,baki,Maaş kartı
+C00569,209,9,259.77,1,2,1,121,Hibernating,baki,Fərdi
+C00570,5,49,3966.33,4,4,5,445,Loyal Customers,sumqayit,Maaş kartı
+C00571,233,5,311.13,1,1,2,112,Hibernating,baki,Maaş kartı
+C00572,9,49,1634.76,3,4,4,344,Loyal Customers,lenkeran,Maaş kartı
+C00574,145,33,1677.56,1,4,4,144,At Risk,mingecevir,Fərdi
+C00575,13,53,1799.8700000000001,3,4,4,344,Loyal Customers,lenkeran,Maaş kartı
+C00576,322,5,286.21999999999997,1,1,1,111,Hibernating,baki,Fərdi
+C00577,86,55,1679.34,2,5,4,254,Can't Lose Them,seki,Maaş kartı
+C00578,42,14,1567.9,2,2,4,224,Hibernating,sumqayit,Fərdi
+C00579,23,14,176.31,3,2,1,321,About to Sleep,lenkeran,Maaş kartı
+C00580,27,11,1042.77,2,2,3,223,Hibernating,baki,Maaş kartı
+C00581,270,12,1006.7,1,2,3,123,Hibernating,baki,Maaş kartı
+C00582,8,15,470.08,4,2,2,422,Potential Loyalists,sumqayit,Fərdi
+C00584,7,1,58.66,4,1,1,411,Promising,baki,Fərdi
+C00585,160,7,444.32000000000005,1,1,2,112,Hibernating,seki,Maaş kartı
+C00586,247,6,309.59999999999997,1,1,2,112,Hibernating,gence,Maaş kartı
+C00587,74,51,3934.42,2,4,5,245,At Risk,baki,Maaş kartı
+C00588,143,29,1561.3600000000001,1,3,4,134,At Risk,baki,Maaş kartı
+C00589,9,35,1359.46,3,4,3,343,Loyal Customers,baki,Premium
+C00590,2,44,3937.26,5,4,5,545,Champions,baki,Fərdi
+C00591,13,9,227.20999999999998,3,2,1,321,About to Sleep,seki,Fərdi
+C00592,8,43,2183.75,4,4,4,444,Loyal Customers,baki,Fərdi
+C00593,10,80,6119.43,3,5,5,355,Loyal Customers,baki,Premium
+C00594,55,19,711.8199999999999,2,3,2,232,At Risk,sumqayit,Maaş kartı
+C00595,267,7,139.69,1,1,1,111,Hibernating,baki,Maaş kartı
+C00596,15,49,2784.39,3,4,5,345,Loyal Customers,baki,Maaş kartı
+C00597,7,5,322.40999999999997,4,1,2,412,Promising,gence,Fərdi
+C00598,6,15,451.46999999999997,4,2,2,422,Potential Loyalists,gence,Fərdi
+C00599,21,80,4254.5,3,5,5,355,Loyal Customers,sirvan,Maaş kartı
+C00600,4,23,899.74,4,3,3,433,Potential Loyalists,sumqayit,Maaş kartı
+C00601,2,48,3138.99,5,4,5,545,Champions,baki,Fərdi
+C00602,100,88,3743.04,2,5,5,255,Can't Lose Them,mingecevir,Maaş kartı
+C00603,13,23,642.78,3,3,2,332,Need Attention,seki,Maaş kartı
+C00604,7,44,1455.3,4,4,4,444,Loyal Customers,gence,Fərdi
+C00606,3,141,8368.96,5,5,5,555,Champions,mingecevir,Premium
+C00607,119,28,548.68,1,3,2,132,At Risk,lenkeran,Fərdi
+C00609,22,15,956.5400000000001,3,2,3,323,About to Sleep,gence,Maaş kartı
+C00610,9,12,608.64,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00611,142,26,633.54,1,3,2,132,At Risk,sumqayit,Fərdi
+C00612,25,26,738.11,3,3,3,333,Need Attention,gence,Fərdi
+C00613,49,14,1016.9,2,2,3,223,Hibernating,sirvan,Maaş kartı
+C00614,4,19,1335.12,4,3,3,433,Potential Loyalists,sirvan,Maaş kartı
+C00615,19,15,642.08,3,2,2,322,About to Sleep,baki,Fərdi
+C00616,7,19,609.21,4,3,2,432,Potential Loyalists,gence,Maaş kartı
+C00617,2,22,489.6,5,3,2,532,Potential Loyalists,mingecevir,Maaş kartı
+C00618,72,96,3672.5099999999998,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00619,11,16,681.61,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00620,96,44,2338.42,2,4,4,244,At Risk,baki,Fərdi
+C00621,8,47,2727.7,4,4,5,445,Loyal Customers,mingecevir,Fərdi
+C00622,3,101,4755.26,5,5,5,555,Champions,baki,Premium
+C00623,22,26,933.3599999999999,3,3,3,333,Need Attention,sirvan,Fərdi
+C00624,158,40,3639.13,1,4,5,145,At Risk,baki,Maaş kartı
+C00625,1,139,5087.34,5,5,5,555,Champions,sirvan,Fərdi
+C00626,8,123,7696.79,4,5,5,455,Loyal Customers,baki,Fərdi
+C00627,2,75,3101.98,5,5,5,555,Champions,mingecevir,Fərdi
+C00628,18,1,19.02,3,1,1,311,About to Sleep,baki,Fərdi
+C00629,34,31,894.4599999999999,2,3,3,233,At Risk,sumqayit,Fərdi
+C00630,82,38,965.6,2,4,3,243,At Risk,lenkeran,Maaş kartı
+C00631,29,7,259.67999999999995,2,1,1,211,Hibernating,seki,Maaş kartı
+C00632,11,17,855.48,3,2,3,323,About to Sleep,lenkeran,Maaş kartı
+C00633,77,35,1779.37,2,4,4,244,At Risk,baki,Fərdi
+C00634,301,5,197.26999999999998,1,1,1,111,Hibernating,baki,Maaş kartı
+C00636,39,17,768.44,2,2,3,223,Hibernating,baki,Fərdi
+C00637,2,52,2991.98,5,4,5,545,Champions,gence,Fərdi
+C00638,10,1,86.46,3,1,1,311,About to Sleep,gence,Maaş kartı
+C00639,326,3,31.43,1,1,1,111,Hibernating,mingecevir,Premium
+C00641,63,5,133.20000000000002,2,1,1,211,Hibernating,gence,Fərdi
+C00642,117,63,1674.58,2,5,4,254,Can't Lose Them,lenkeran,Maaş kartı
+C00643,326,2,61.28,1,1,1,111,Hibernating,baki,Fərdi
+C00644,2,46,1678.53,5,4,4,544,Champions,baki,Maaş kartı
+C00645,10,12,213.43,3,2,1,321,About to Sleep,sumqayit,Maaş kartı
+C00646,2,10,266.96999999999997,5,2,1,521,Potential Loyalists,lenkeran,Fərdi
+C00647,65,58,3247.35,2,5,5,255,Can't Lose Them,baki,Fərdi
+C00649,1,40,1405.3,5,4,3,543,Champions,gence,Fərdi
+C00650,16,39,1535.08,3,4,4,344,Loyal Customers,baki,Fərdi
+C00651,4,94,9180.69,4,5,5,455,Loyal Customers,baki,Fərdi
+C00652,153,52,1552.24,1,4,4,144,At Risk,seki,Fərdi
+C00653,159,32,1931.31,1,4,4,144,At Risk,gence,Maaş kartı
+C00654,3,17,855.9,5,2,3,523,Potential Loyalists,baki,Maaş kartı
+C00655,316,1,5.18,1,1,1,111,Hibernating,lenkeran,Fərdi
+C00656,1,47,2548.52,5,4,4,544,Champions,baki,Maaş kartı
+C00657,14,39,970.8,3,4,3,343,Loyal Customers,lenkeran,Maaş kartı
+C00658,26,18,451.59000000000003,2,2,2,222,Hibernating,baki,Maaş kartı
+C00659,82,38,2771.33,2,4,5,245,At Risk,sumqayit,Maaş kartı
+C00661,81,36,2069.48,2,4,4,244,At Risk,baki,Maaş kartı
+C00662,135,34,584.73,1,4,2,142,At Risk,seki,Maaş kartı
+C00664,118,30,2254.79,2,3,4,234,At Risk,baki,Fərdi
+C00665,360,1,10.36,1,1,1,111,Hibernating,baki,Fərdi
+C00667,137,36,1040.19,1,4,3,143,At Risk,lenkeran,Maaş kartı
+C00668,223,6,222.18,1,1,1,111,Hibernating,sirvan,Maaş kartı
+C00669,149,19,962.51,1,3,3,133,At Risk,baki,Fərdi
+C00670,259,12,487.35,1,2,2,122,Hibernating,baki,Fərdi
+C00671,1,67,4094.98,5,5,5,555,Champions,baki,Fərdi
+C00672,8,22,1426.19,4,3,4,434,Potential Loyalists,sumqayit,Fərdi
+C00673,6,148,9751.85,4,5,5,455,Loyal Customers,sirvan,Fərdi
+C00674,2,5,219.6,5,1,1,511,New Customers,gence,Maaş kartı
+C00675,338,1,32.21,1,1,1,111,Hibernating,sumqayit,Premium
+C00676,6,27,2119.42,4,3,4,434,Potential Loyalists,baki,Maaş kartı
+C00677,5,8,136.59,4,1,1,411,Promising,seki,Maaş kartı
+C00678,29,4,45.45,2,1,1,211,Hibernating,baki,Fərdi
+C00679,345,1,7.78,1,1,1,111,Hibernating,baki,Maaş kartı
+C00680,3,56,3310.99,5,5,5,555,Champions,baki,Premium
+C00681,16,9,677.64,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00682,330,2,60.89,1,1,1,111,Hibernating,baki,Maaş kartı
+C00683,1,64,4886.22,5,5,5,555,Champions,baki,Maaş kartı
+C00684,11,11,219.37,3,2,1,321,About to Sleep,baki,Maaş kartı
+C00685,2,99,8801.36,5,5,5,555,Champions,gence,Premium
+C00686,1,104,7489.49,5,5,5,555,Champions,baki,Premium
+C00687,28,11,486.9,2,2,2,222,Hibernating,baki,Fərdi
+C00688,7,53,2692.68,4,5,5,455,Loyal Customers,sirvan,Maaş kartı
+C00689,8,10,175.17000000000002,4,2,1,421,Potential Loyalists,mingecevir,Fərdi
+C00690,3,47,2675.32,5,4,4,544,Champions,sumqayit,Fərdi
+C00691,15,24,1390.07,3,3,3,333,Need Attention,baki,Fərdi
+C00692,307,3,68.03,1,1,1,111,Hibernating,seki,Maaş kartı
+C00693,75,9,254.39000000000001,2,2,1,221,Hibernating,baki,Fərdi
+C00694,4,43,2808.7799999999997,4,4,5,445,Loyal Customers,baki,Maaş kartı
+C00695,235,8,252.2,1,1,1,111,Hibernating,seki,Fərdi
+C00696,98,63,4097.89,2,5,5,255,Can't Lose Them,sumqayit,Maaş kartı
+C00697,63,1,3.21,2,1,1,211,Hibernating,mingecevir,Maaş kartı
+C00698,346,1,2.23,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C00699,8,31,1558.22,4,3,4,434,Potential Loyalists,gence,Fərdi
+C00700,14,31,1305.5,3,3,3,333,Need Attention,baki,Fərdi
+C00701,5,57,3063.36,4,5,5,455,Loyal Customers,baki,Premium
+C00702,2,35,1702.98,5,4,4,544,Champions,baki,Maaş kartı
+C00703,301,3,24.389999999999997,1,1,1,111,Hibernating,baki,Fərdi
+C00704,2,91,4036.14,5,5,5,555,Champions,seki,Maaş kartı
+C00705,16,31,1199.44,3,3,3,333,Need Attention,baki,Fərdi
+C00706,32,14,724.93,2,2,2,222,Hibernating,sumqayit,Maaş kartı
+C00707,85,27,1348.3799999999999,2,3,3,233,At Risk,mingecevir,Fərdi
+C00708,120,16,1938.01,1,2,4,124,Hibernating,mingecevir,Fərdi
+C00709,14,20,1957.34,3,3,4,334,Need Attention,baki,Maaş kartı
+C00710,25,17,1126.08,3,2,3,323,About to Sleep,baki,Maaş kartı
+C00711,122,48,1874.8600000000001,1,4,4,144,At Risk,sirvan,Maaş kartı
+C00712,6,40,3645.68,4,4,5,445,Loyal Customers,gence,Maaş kartı
+C00713,13,20,629.42,3,3,2,332,Need Attention,lenkeran,Fərdi
+C00714,1,79,2997.03,5,5,5,555,Champions,seki,Maaş kartı
+C00715,34,2,28.67,2,1,1,211,Hibernating,mingecevir,Maaş kartı
+C00716,108,49,1350.2,2,4,3,243,At Risk,baki,Premium
+C00718,1,17,1070.6399999999999,5,2,3,523,Potential Loyalists,baki,Fərdi
+C00719,7,78,4902.92,4,5,5,455,Loyal Customers,gence,Maaş kartı
+C00721,47,16,633.39,2,2,2,222,Hibernating,baki,Maaş kartı
+C00722,7,9,187.62,4,2,1,421,Potential Loyalists,baki,Fərdi
+C00723,8,43,3311.06,4,4,5,445,Loyal Customers,baki,Fərdi
+C00724,11,3,397.32,3,1,2,312,About to Sleep,sirvan,Maaş kartı
+C00725,273,10,503.29999999999995,1,2,2,122,Hibernating,baki,Fərdi
+C00726,1,16,918.61,5,2,3,523,Potential Loyalists,baki,Premium
+C00727,5,58,4231.92,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00728,117,35,1726.5,2,4,4,244,At Risk,baki,Maaş kartı
+C00729,317,2,61.089999999999996,1,1,1,111,Hibernating,baki,Fərdi
+C00730,3,99,7550.82,5,5,5,555,Champions,baki,Premium
+C00732,91,40,1380.61,2,4,3,243,At Risk,baki,Maaş kartı
+C00734,3,43,1427.75,5,4,4,544,Champions,baki,Maaş kartı
+C00735,323,1,58.81,1,1,1,111,Hibernating,baki,Fərdi
+C00736,3,29,1088.75,5,3,3,533,Potential Loyalists,gence,Maaş kartı
+C00737,309,4,101.92,1,1,1,111,Hibernating,baki,Fərdi
+C00738,3,74,8503.04,5,5,5,555,Champions,baki,Fərdi
+C00739,34,14,322.74,2,2,2,222,Hibernating,baki,Fərdi
+C00740,118,37,2536.95,2,4,4,244,At Risk,baki,Fərdi
+C00742,2,77,5450.3,5,5,5,555,Champions,baki,Premium
+C00743,50,11,195.59,2,2,1,221,Hibernating,lenkeran,Fərdi
+C00744,17,8,305.96999999999997,3,1,2,312,About to Sleep,baki,Maaş kartı
+C00745,1,52,1923.59,5,4,4,544,Champions,baki,Maaş kartı
+C00746,16,9,402.07,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00747,6,49,4680.41,4,4,5,445,Loyal Customers,baki,Fərdi
+C00748,3,41,1496.53,5,4,4,544,Champions,baki,Fərdi
+C00749,15,21,835.99,3,3,3,333,Need Attention,mingecevir,Fərdi
+C00750,5,44,2309.04,4,4,4,444,Loyal Customers,lenkeran,Premium
+C00751,101,34,982.25,2,4,3,243,At Risk,baki,Maaş kartı
+C00752,8,31,1346.76,4,3,3,433,Potential Loyalists,baki,Premium
+C00753,1,39,2409.61,5,4,4,544,Champions,baki,Maaş kartı
+C00754,5,1,58.22,4,1,1,411,Promising,baki,Maaş kartı
+C00755,3,43,2954.47,5,4,5,545,Champions,gence,Premium
+C00756,111,41,2519.75,2,4,4,244,At Risk,baki,Fərdi
+C00757,232,4,139.19,1,1,1,111,Hibernating,baki,Maaş kartı
+C00758,2,23,760.98,5,3,3,533,Potential Loyalists,sirvan,Maaş kartı
+C00759,3,24,1915.08,5,3,4,534,Potential Loyalists,baki,Maaş kartı
+C00760,69,42,2187.41,2,4,4,244,At Risk,baki,Maaş kartı
+C00761,3,71,3759.79,5,5,5,555,Champions,gence,Maaş kartı
+C00762,29,3,188.85,2,1,1,211,Hibernating,baki,Maaş kartı
+C00763,141,39,1824.31,1,4,4,144,At Risk,baki,Maaş kartı
+C00764,227,8,246.59,1,1,1,111,Hibernating,baki,Maaş kartı
+C00765,7,16,511.65999999999997,4,2,2,422,Potential Loyalists,seki,Fərdi
+C00766,16,86,3786.62,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C00768,1,6,136.98,5,1,1,511,New Customers,baki,Fərdi
+C00769,134,40,1715.19,1,4,4,144,At Risk,baki,Fərdi
+C00770,1,81,2959.05,5,5,5,555,Champions,sumqayit,Maaş kartı
+C00771,169,12,548.95,1,2,2,122,Hibernating,baki,Fərdi
+C00772,49,12,454.7,2,2,2,222,Hibernating,sumqayit,Maaş kartı
+C00773,7,73,2328.75,4,5,4,454,Loyal Customers,sumqayit,Maaş kartı
+C00774,146,22,979.33,1,3,3,133,At Risk,lenkeran,Maaş kartı
+C00775,7,14,352.99,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C00776,1,84,4979.74,5,5,5,555,Champions,lenkeran,Premium
+C00777,256,5,79.02000000000001,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C00778,123,21,857.4499999999999,1,3,3,133,At Risk,baki,Fərdi
+C00779,95,27,1077.1000000000001,2,3,3,233,At Risk,mingecevir,Fərdi
+C00780,219,6,368.63,1,1,2,112,Hibernating,lenkeran,Maaş kartı
+C00781,275,2,13.78,1,1,1,111,Hibernating,baki,Maaş kartı
+C00782,7,74,3239.11,4,5,5,455,Loyal Customers,seki,Maaş kartı
+C00783,13,25,1324.69,3,3,3,333,Need Attention,baki,Maaş kartı
+C00784,232,4,77.84,1,1,1,111,Hibernating,sumqayit,Fərdi
+C00785,6,28,729.54,4,3,2,432,Potential Loyalists,sirvan,Fərdi
+C00786,11,39,1602.83,3,4,4,344,Loyal Customers,baki,Fərdi
+C00787,1,28,1216.5,5,3,3,533,Potential Loyalists,lenkeran,Maaş kartı
+C00788,7,55,2912.55,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00789,127,38,1300.42,1,4,3,143,At Risk,mingecevir,Fərdi
+C00790,22,14,557.27,3,2,2,322,About to Sleep,sumqayit,Maaş kartı
+C00791,1,20,531.1,5,3,2,532,Potential Loyalists,baki,Maaş kartı
+C00792,62,11,229.7,2,2,1,221,Hibernating,baki,Premium
+C00793,31,13,283.55,2,2,1,221,Hibernating,baki,Maaş kartı
+C00794,120,17,670.51,1,2,2,122,Hibernating,baki,Fərdi
+C00795,314,3,185.08,1,1,1,111,Hibernating,baki,Fərdi
+C00796,199,9,566.52,1,2,2,122,Hibernating,baki,Maaş kartı
+C00797,35,28,762.25,2,3,3,233,At Risk,baki,Fərdi
+C00798,29,7,360.42,2,1,2,212,Hibernating,baki,Maaş kartı
+C00799,59,17,422.22,2,2,2,222,Hibernating,gence,Maaş kartı
+C00800,279,6,137.64,1,1,1,111,Hibernating,gence,Fərdi
+C00801,5,14,986.59,4,2,3,423,Potential Loyalists,gence,Fərdi
+C00802,1,36,1254.58,5,4,3,543,Champions,baki,Fərdi
+C00803,1,15,254.48000000000002,5,2,1,521,Potential Loyalists,seki,Maaş kartı
+C00804,11,21,872.79,3,3,3,333,Need Attention,sumqayit,Fərdi
+C00805,5,56,1583.52,4,5,4,454,Loyal Customers,baki,Fərdi
+C00807,2,2,92.25999999999999,5,1,1,511,New Customers,gence,Maaş kartı
+C00808,276,4,422.28999999999996,1,1,2,112,Hibernating,baki,Maaş kartı
+C00810,7,48,2087.39,4,4,4,444,Loyal Customers,sirvan,Fərdi
+C00811,8,13,427.96000000000004,4,2,2,422,Potential Loyalists,baki,Fərdi
+C00812,31,21,764.9200000000001,2,3,3,233,At Risk,baki,Maaş kartı
+C00813,148,48,1324.64,1,4,3,143,At Risk,sirvan,Fərdi
+C00814,4,53,4350.53,4,5,5,455,Loyal Customers,sumqayit,Premium
+C00815,9,48,2578.39,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C00816,200,2,33.11,1,1,1,111,Hibernating,seki,Maaş kartı
+C00817,89,51,1245.96,2,4,3,243,At Risk,seki,Maaş kartı
+C00818,11,43,2549.32,3,4,4,344,Loyal Customers,sumqayit,Fərdi
+C00819,5,89,6034.91,4,5,5,455,Loyal Customers,sumqayit,Premium
+C00820,2,83,2888.5,5,5,5,555,Champions,baki,Maaş kartı
+C00821,6,36,1975.69,4,4,4,444,Loyal Customers,baki,Fərdi
+C00822,272,6,77.86,1,1,1,111,Hibernating,sumqayit,Fərdi
+C00823,36,11,404.59,2,2,2,222,Hibernating,baki,Premium
+C00824,2,42,1974.66,5,4,4,544,Champions,gence,Maaş kartı
+C00825,287,3,42.290000000000006,1,1,1,111,Hibernating,lenkeran,Fərdi
+C00826,313,3,263.92,1,1,1,111,Hibernating,baki,Maaş kartı
+C00827,6,49,3874.52,4,4,5,445,Loyal Customers,sumqayit,Fərdi
+C00828,323,8,127.09,1,1,1,111,Hibernating,baki,Maaş kartı
+C00829,333,2,104.89,1,1,1,111,Hibernating,seki,Maaş kartı
+C00830,10,49,3600.21,3,4,5,345,Loyal Customers,baki,Premium
+C00831,65,40,1303.08,2,4,3,243,At Risk,sumqayit,Maaş kartı
+C00832,4,69,3272.72,4,5,5,455,Loyal Customers,sumqayit,Maaş kartı
+C00833,26,13,690.54,2,2,2,222,Hibernating,baki,Maaş kartı
+C00834,9,19,438.38,3,3,2,332,Need Attention,gence,Premium
+C00835,10,55,4063.5099999999998,3,5,5,355,Loyal Customers,gence,Premium
+C00836,55,24,798.87,2,3,3,233,At Risk,sumqayit,Fərdi
+C00837,12,2,132.03,3,1,1,311,About to Sleep,mingecevir,Maaş kartı
+C00838,1,108,4444.14,5,5,5,555,Champions,sirvan,Maaş kartı
+C00839,339,1,53.82,1,1,1,111,Hibernating,baki,Maaş kartı
+C00840,75,39,2063.56,2,4,4,244,At Risk,baki,Fərdi
+C00841,1,62,3181.42,5,5,5,555,Champions,baki,Maaş kartı
+C00842,7,68,2846.7200000000003,4,5,5,455,Loyal Customers,mingecevir,Fərdi
+C00843,81,32,1136.19,2,4,3,243,At Risk,sumqayit,Fərdi
+C00844,6,168,14078.9,4,5,5,455,Loyal Customers,baki,Premium
+C00845,14,20,798.39,3,3,3,333,Need Attention,baki,Fərdi
+C00847,316,4,158.26,1,1,1,111,Hibernating,baki,Fərdi
+C00848,1,18,695.71,5,2,2,522,Potential Loyalists,gence,Fərdi
+C00849,1,35,2100.71,5,4,4,544,Champions,baki,Fərdi
+C00850,129,16,885.38,1,2,3,123,Hibernating,sirvan,Fərdi
+C00851,1,134,6912.08,5,5,5,555,Champions,baki,Premium
+C00852,3,151,10863.86,5,5,5,555,Champions,baki,Fərdi
+C00853,17,28,598.03,3,3,2,332,Need Attention,lenkeran,Fərdi
+C00854,82,21,648.0,2,3,2,232,At Risk,seki,Fərdi
+C00855,27,21,1100.13,2,3,3,233,At Risk,baki,Maaş kartı
+C00856,94,31,3846.21,2,3,5,235,At Risk,baki,Fərdi
+C00857,101,41,1810.72,2,4,4,244,At Risk,gence,Fərdi
+C00858,5,39,1559.6100000000001,4,4,4,444,Loyal Customers,seki,Maaş kartı
+C00859,11,7,300.85,3,1,2,312,About to Sleep,baki,Fərdi
+C00860,16,7,216.3,3,1,1,311,About to Sleep,baki,Fərdi
+C00861,15,9,116.27,3,2,1,321,About to Sleep,mingecevir,Fərdi
+C00862,8,15,449.8,4,2,2,422,Potential Loyalists,gence,Fərdi
+C00863,1,82,3255.7,5,5,5,555,Champions,mingecevir,Maaş kartı
+C00864,218,7,360.07,1,1,2,112,Hibernating,sumqayit,Maaş kartı
+C00865,158,9,233.44,1,2,1,121,Hibernating,baki,Maaş kartı
+C00866,113,40,1089.76,2,4,3,243,At Risk,seki,Maaş kartı
+C00868,6,18,421.0,4,2,2,422,Potential Loyalists,mingecevir,Fərdi
+C00869,19,18,623.02,3,2,2,322,About to Sleep,baki,Maaş kartı
+C00870,1,28,1932.45,5,3,4,534,Potential Loyalists,baki,Fərdi
+C00871,9,16,394.4,3,2,2,322,About to Sleep,mingecevir,Maaş kartı
+C00872,10,26,1193.15,3,3,3,333,Need Attention,baki,Maaş kartı
+C00873,19,13,396.17,3,2,2,322,About to Sleep,sirvan,Fərdi
+C00874,89,45,1551.06,2,4,4,244,At Risk,baki,Fərdi
+C00875,5,46,2041.1499999999999,4,4,4,444,Loyal Customers,gence,Maaş kartı
+C00876,91,46,1280.62,2,4,3,243,At Risk,seki,Fərdi
+C00877,137,54,2125.06,1,5,4,154,Can't Lose Them,baki,Maaş kartı
+C00878,337,2,385.58,1,1,2,112,Hibernating,baki,Maaş kartı
+C00880,8,24,1630.09,4,3,4,434,Potential Loyalists,sumqayit,Fərdi
+C00881,19,76,4644.65,3,5,5,355,Loyal Customers,baki,Fərdi
+C00882,2,40,1732.34,5,4,4,544,Champions,sumqayit,Fərdi
+C00883,17,55,2977.98,3,5,5,355,Loyal Customers,sirvan,Maaş kartı
+C00884,247,4,104.38,1,1,1,111,Hibernating,baki,Maaş kartı
+C00885,14,22,676.63,3,3,2,332,Need Attention,baki,Fərdi
+C00886,10,10,751.5500000000001,3,2,3,323,About to Sleep,baki,Maaş kartı
+C00887,1,8,222.73,5,1,1,511,New Customers,baki,Maaş kartı
+C00888,309,4,174.87,1,1,1,111,Hibernating,baki,Maaş kartı
+C00889,3,16,680.14,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C00890,2,78,4949.1,5,5,5,555,Champions,gence,Maaş kartı
+C00891,3,8,406.53000000000003,5,1,2,512,New Customers,baki,Maaş kartı
+C00892,8,11,340.2,4,2,2,422,Potential Loyalists,sirvan,Fərdi
+C00893,5,50,5072.8099999999995,4,4,5,445,Loyal Customers,baki,Maaş kartı
+C00894,10,22,1081.59,3,3,3,333,Need Attention,baki,Maaş kartı
+C00895,2,32,1544.15,5,4,4,544,Champions,mingecevir,Fərdi
+C00896,102,62,2745.63,2,5,5,255,Can't Lose Them,seki,Maaş kartı
+C00897,7,63,5270.72,4,5,5,455,Loyal Customers,baki,Fərdi
+C00898,78,17,1347.57,2,2,3,223,Hibernating,baki,Fərdi
+C00899,12,24,1113.83,3,3,3,333,Need Attention,baki,Maaş kartı
+C00900,1,28,1139.87,5,3,3,533,Potential Loyalists,sumqayit,Maaş kartı
+C00901,43,10,260.38,2,2,1,221,Hibernating,baki,Maaş kartı
+C00902,2,86,6132.74,5,5,5,555,Champions,baki,Maaş kartı
+C00904,7,42,2789.4900000000002,4,4,5,445,Loyal Customers,baki,Premium
+C00905,1,31,1156.51,5,3,3,533,Potential Loyalists,sirvan,Fərdi
+C00907,1,47,3030.61,5,4,5,545,Champions,baki,Fərdi
+C00908,108,35,1589.8799999999999,2,4,4,244,At Risk,baki,Maaş kartı
+C00909,26,27,1333.35,2,3,3,233,At Risk,baki,Fərdi
+C00910,131,21,1920.63,1,3,4,134,At Risk,baki,Fərdi
+C00911,120,5,116.38,1,1,1,111,Hibernating,mingecevir,Maaş kartı
+C00912,248,10,238.92,1,2,1,121,Hibernating,seki,Maaş kartı
+C00914,14,14,461.40999999999997,3,2,2,322,About to Sleep,sirvan,Fərdi
+C00915,42,11,379.89,2,2,2,222,Hibernating,sirvan,Maaş kartı
+C00916,248,6,203.58,1,1,1,111,Hibernating,sirvan,Fərdi
+C00917,1,100,5214.07,5,5,5,555,Champions,baki,Maaş kartı
+C00918,93,30,752.89,2,3,3,233,At Risk,baki,Maaş kartı
+C00919,10,5,171.28,3,1,1,311,About to Sleep,baki,Fərdi
+C00920,2,29,930.37,5,3,3,533,Potential Loyalists,sumqayit,Maaş kartı
+C00921,7,5,237.55,4,1,1,411,Promising,baki,Maaş kartı
+C00922,18,13,162.99,3,2,1,321,About to Sleep,lenkeran,Fərdi
+C00923,3,78,2629.51,5,5,4,554,Champions,sumqayit,Maaş kartı
+C00924,317,1,7.27,1,1,1,111,Hibernating,sumqayit,Fərdi
+C00925,5,16,918.87,4,2,3,423,Potential Loyalists,baki,Fərdi
+C00926,19,21,588.91,3,3,2,332,Need Attention,baki,Maaş kartı
+C00927,2,33,1248.0,5,4,3,543,Champions,baki,Maaş kartı
+C00928,43,9,103.18,2,2,1,221,Hibernating,lenkeran,Maaş kartı
+C00929,1,170,10363.87,5,5,5,555,Champions,sumqayit,Maaş kartı
+C00930,15,12,647.5699999999999,3,2,2,322,About to Sleep,gence,Fərdi
+C00931,8,47,3307.04,4,4,5,445,Loyal Customers,baki,Fərdi
+C00932,137,42,2486.64,1,4,4,144,At Risk,baki,Fərdi
+C00933,92,61,2609.24,2,5,4,254,Can't Lose Them,baki,Maaş kartı
+C00934,4,15,512.23,4,2,2,422,Potential Loyalists,mingecevir,Maaş kartı
+C00935,1,90,5562.52,5,5,5,555,Champions,mingecevir,Fərdi
+C00936,1,97,4922.12,5,5,5,555,Champions,baki,Premium
+C00937,111,47,2362.38,2,4,4,244,At Risk,sirvan,Maaş kartı
+C00938,4,53,2893.94,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C00939,17,27,711.62,3,3,2,332,Need Attention,seki,Premium
+C00940,3,21,965.25,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C00941,49,10,284.6,2,2,1,221,Hibernating,baki,Maaş kartı
+C00942,21,26,1060.97,3,3,3,333,Need Attention,lenkeran,Maaş kartı
+C00943,10,46,3252.77,3,4,5,345,Loyal Customers,baki,Fərdi
+C00944,6,73,2760.14,4,5,5,455,Loyal Customers,baki,Fərdi
+C00945,78,11,798.66,2,2,3,223,Hibernating,baki,Maaş kartı
+C00946,16,33,2057.73,3,4,4,344,Loyal Customers,baki,Fərdi
+C00947,5,6,284.88,4,1,1,411,Promising,gence,Maaş kartı
+C00948,298,3,42.040000000000006,1,1,1,111,Hibernating,lenkeran,Fərdi
+C00949,207,10,209.98999999999998,1,2,1,121,Hibernating,seki,Maaş kartı
+C00950,31,25,1045.7,2,3,3,233,At Risk,baki,Fərdi
+C00951,1,18,1345.9199999999998,5,2,3,523,Potential Loyalists,sumqayit,Maaş kartı
+C00953,1,137,10657.33,5,5,5,555,Champions,baki,Maaş kartı
+C00954,31,1,11.38,2,1,1,211,Hibernating,baki,Fərdi
+C00955,51,13,376.74,2,2,2,222,Hibernating,sirvan,Fərdi
+C00956,4,19,549.11,4,3,2,432,Potential Loyalists,seki,Maaş kartı
+C00957,11,26,1061.47,3,3,3,333,Need Attention,mingecevir,Maaş kartı
+C00958,10,24,809.9300000000001,3,3,3,333,Need Attention,baki,Fərdi
+C00959,139,7,388.06,1,1,2,112,Hibernating,baki,Maaş kartı
+C00960,1,33,2227.85,5,4,4,544,Champions,sumqayit,Maaş kartı
+C00961,1,45,2523.19,5,4,4,544,Champions,sumqayit,Maaş kartı
+C00962,13,41,1356.34,3,4,3,343,Loyal Customers,baki,Maaş kartı
+C00963,259,5,232.06,1,1,1,111,Hibernating,baki,Maaş kartı
+C00965,13,30,1356.69,3,3,3,333,Need Attention,sirvan,Fərdi
+C00966,2,4,135.55,5,1,1,511,New Customers,baki,Fərdi
+C00967,8,25,1457.85,4,3,4,434,Potential Loyalists,sirvan,Fərdi
+C00968,12,26,1444.29,3,3,4,334,Need Attention,baki,Fərdi
+C00969,1,17,329.29,5,2,2,522,Potential Loyalists,sumqayit,Maaş kartı
+C00970,10,44,2845.76,3,4,5,345,Loyal Customers,baki,Fərdi
+C00971,17,25,710.37,3,3,2,332,Need Attention,baki,Fərdi
+C00972,122,39,1683.6000000000001,1,4,4,144,At Risk,baki,Maaş kartı
+C00973,22,24,596.19,3,3,2,332,Need Attention,baki,Maaş kartı
+C00974,316,2,34.02,1,1,1,111,Hibernating,seki,Fərdi
+C00975,8,27,972.4300000000001,4,3,3,433,Potential Loyalists,baki,Fərdi
+C00976,80,52,2734.87,2,4,5,245,At Risk,sumqayit,Fərdi
+C00977,311,10,353.13,1,2,2,122,Hibernating,baki,Fərdi
+C00978,28,9,338.01,2,2,2,222,Hibernating,baki,Fərdi
+C00979,24,9,269.83,3,2,1,321,About to Sleep,sumqayit,Fərdi
+C00980,17,39,2488.84,3,4,4,344,Loyal Customers,baki,Fərdi
+C00981,1,3,100.15,5,1,1,511,New Customers,sirvan,Fərdi
+C00982,85,23,636.84,2,3,2,232,At Risk,lenkeran,Fərdi
+C00983,216,8,264.03,1,1,1,111,Hibernating,mingecevir,Premium
+C00984,143,16,575.54,1,2,2,122,Hibernating,baki,Fərdi
+C00985,26,20,698.08,2,3,2,232,At Risk,baki,Maaş kartı
+C00986,22,20,495.90999999999997,3,3,2,332,Need Attention,seki,Maaş kartı
+C00987,8,52,5080.03,4,4,5,445,Loyal Customers,baki,Premium
+C00988,88,61,3271.9,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C00989,20,2,62.66,3,1,1,311,About to Sleep,baki,Premium
+C00990,8,52,1018.23,4,4,3,443,Loyal Customers,mingecevir,Maaş kartı
+C00991,91,25,994.26,2,3,3,233,At Risk,sumqayit,Premium
+C00992,26,25,701.39,2,3,2,232,At Risk,mingecevir,Fərdi
+C00993,5,73,3152.7,4,5,5,455,Loyal Customers,mingecevir,Fərdi
+C00994,21,25,1456.78,3,3,4,334,Need Attention,baki,Fərdi
+C00995,253,3,237.41,1,1,1,111,Hibernating,seki,Maaş kartı
+C00996,1,55,4091.4,5,5,5,555,Champions,baki,Maaş kartı
+C00997,67,11,333.93,2,2,2,222,Hibernating,gence,Fərdi
+C00998,2,100,11170.73,5,5,5,555,Champions,baki,Premium
+C00999,1,8,523.0,5,1,2,512,New Customers,sirvan,Fərdi
+C01000,10,12,512.89,3,2,2,322,About to Sleep,baki,Fərdi
+C01001,1,90,4418.92,5,5,5,555,Champions,baki,Fərdi
+C01002,39,17,881.1,2,2,3,223,Hibernating,baki,Maaş kartı
+C01003,3,55,3002.5,5,5,5,555,Champions,baki,Premium
+C01004,324,6,207.91,1,1,1,111,Hibernating,baki,Maaş kartı
+C01005,1,7,230.24,5,1,1,511,New Customers,gence,Maaş kartı
+C01006,125,44,1531.56,1,4,4,144,At Risk,baki,Fərdi
+C01007,312,3,46.81,1,1,1,111,Hibernating,seki,Fərdi
+C01008,71,34,1711.47,2,4,4,244,At Risk,baki,Maaş kartı
+C01009,15,35,1458.75,3,4,4,344,Loyal Customers,gence,Maaş kartı
+C01010,6,16,525.95,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C01011,22,14,559.28,3,2,2,322,About to Sleep,gence,Maaş kartı
+C01012,26,13,332.44,2,2,2,222,Hibernating,sumqayit,Fərdi
+C01013,68,22,1012.14,2,3,3,233,At Risk,baki,Fərdi
+C01014,6,44,2336.08,4,4,4,444,Loyal Customers,sirvan,Fərdi
+C01015,98,36,1463.8700000000001,2,4,4,244,At Risk,baki,Maaş kartı
+C01016,1,61,2220.6,5,5,4,554,Champions,baki,Maaş kartı
+C01017,1,3,50.57,5,1,1,511,New Customers,gence,Fərdi
+C01018,201,9,177.35,1,2,1,121,Hibernating,lenkeran,Fərdi
+C01019,50,17,1097.58,2,2,3,223,Hibernating,baki,Fərdi
+C01020,2,64,3312.45,5,5,5,555,Champions,baki,Maaş kartı
+C01021,14,5,266.81,3,1,1,311,About to Sleep,seki,Fərdi
+C01022,21,36,2071.15,3,4,4,344,Loyal Customers,mingecevir,Maaş kartı
+C01023,3,69,6064.33,5,5,5,555,Champions,sirvan,Premium
+C01024,197,11,343.01,1,2,2,122,Hibernating,sumqayit,Fərdi
+C01025,10,3,732.21,3,1,3,313,About to Sleep,gence,Maaş kartı
+C01026,16,6,271.31,3,1,1,311,About to Sleep,baki,Fərdi
+C01027,8,12,515.29,4,2,2,422,Potential Loyalists,sirvan,Maaş kartı
+C01028,15,8,241.93,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01029,16,29,937.55,3,3,3,333,Need Attention,gence,Maaş kartı
+C01030,20,24,723.0600000000001,3,3,2,332,Need Attention,baki,Fərdi
+C01032,311,1,13.92,1,1,1,111,Hibernating,gence,Maaş kartı
+C01033,32,14,1187.24,2,2,3,223,Hibernating,baki,Maaş kartı
+C01034,2,46,1891.03,5,4,4,544,Champions,seki,Maaş kartı
+C01035,17,8,224.8,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01036,291,8,408.5,1,1,2,112,Hibernating,gence,Fərdi
+C01037,1,91,7121.16,5,5,5,555,Champions,baki,Maaş kartı
+C01038,1,101,7797.39,5,5,5,555,Champions,baki,Fərdi
+C01039,5,33,1595.8,4,4,4,444,Loyal Customers,baki,Premium
+C01041,4,29,945.65,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01042,4,57,3062.35,4,5,5,455,Loyal Customers,gence,Fərdi
+C01043,20,23,1442.8,3,3,4,334,Need Attention,gence,Fərdi
+C01044,20,1,25.7,3,1,1,311,About to Sleep,gence,Fərdi
+C01045,67,34,1655.18,2,4,4,244,At Risk,baki,Maaş kartı
+C01046,27,23,832.06,2,3,3,233,At Risk,baki,Fərdi
+C01047,7,26,1439.07,4,3,4,434,Potential Loyalists,baki,Fərdi
+C01048,1,19,477.44,5,3,2,532,Potential Loyalists,mingecevir,Maaş kartı
+C01049,15,45,2298.57,3,4,4,344,Loyal Customers,lenkeran,Fərdi
+C01050,6,23,1566.59,4,3,4,434,Potential Loyalists,baki,Fərdi
+C01052,11,19,719.84,3,3,2,332,Need Attention,baki,Maaş kartı
+C01053,1,56,4408.5,5,5,5,555,Champions,baki,Maaş kartı
+C01054,167,10,520.24,1,2,2,122,Hibernating,baki,Fərdi
+C01055,119,36,877.5,1,4,3,143,At Risk,baki,Maaş kartı
+C01056,121,29,1578.76,1,3,4,134,At Risk,gence,Premium
+C01057,272,6,105.75999999999999,1,1,1,111,Hibernating,seki,Maaş kartı
+C01058,3,54,2011.1,5,5,4,554,Champions,baki,Maaş kartı
+C01059,4,126,6802.0,4,5,5,455,Loyal Customers,sumqayit,Maaş kartı
+C01060,1,19,552.16,5,3,2,532,Potential Loyalists,gence,Fərdi
+C01061,6,23,682.13,4,3,2,432,Potential Loyalists,sirvan,Fərdi
+C01062,17,24,1472.13,3,3,4,334,Need Attention,sumqayit,Maaş kartı
+C01063,3,102,8456.59,5,5,5,555,Champions,baki,Maaş kartı
+C01064,119,48,2422.03,1,4,4,144,At Risk,sumqayit,Maaş kartı
+C01065,6,22,501.83000000000004,4,3,2,432,Potential Loyalists,baki,Maaş kartı
+C01066,6,49,2086.38,4,4,4,444,Loyal Customers,sirvan,Fərdi
+C01067,14,26,1046.53,3,3,3,333,Need Attention,baki,Maaş kartı
+C01068,216,3,194.34,1,1,1,111,Hibernating,gence,Maaş kartı
+C01069,146,19,2141.32,1,3,4,134,At Risk,baki,Fərdi
+C01070,12,20,923.36,3,3,3,333,Need Attention,baki,Fərdi
+C01071,141,39,1043.94,1,4,3,143,At Risk,seki,Premium
+C01072,16,13,293.36,3,2,2,322,About to Sleep,sumqayit,Fərdi
+C01073,10,55,2475.96,3,5,4,354,Loyal Customers,baki,Maaş kartı
+C01074,360,2,42.93,1,1,1,111,Hibernating,sirvan,Fərdi
+C01075,9,41,2225.59,3,4,4,344,Loyal Customers,lenkeran,Fərdi
+C01076,23,21,980.79,3,3,3,333,Need Attention,baki,Premium
+C01077,18,17,547.08,3,2,2,322,About to Sleep,sumqayit,Maaş kartı
+C01078,20,22,696.5699999999999,3,3,2,332,Need Attention,baki,Maaş kartı
+C01079,66,19,1341.68,2,3,3,233,At Risk,gence,Fərdi
+C01080,2,22,802.14,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01082,7,23,1230.76,4,3,3,433,Potential Loyalists,seki,Maaş kartı
+C01083,318,1,2.01,1,1,1,111,Hibernating,seki,Maaş kartı
+C01084,10,14,202.26,3,2,1,321,About to Sleep,lenkeran,Maaş kartı
+C01086,15,13,581.4300000000001,3,2,2,322,About to Sleep,mingecevir,Maaş kartı
+C01087,222,11,270.28,1,2,1,121,Hibernating,mingecevir,Fərdi
+C01088,248,6,71.28,1,1,1,111,Hibernating,mingecevir,Fərdi
+C01089,2,101,7465.58,5,5,5,555,Champions,baki,Maaş kartı
+C01090,4,3,93.38000000000001,4,1,1,411,Promising,baki,Fərdi
+C01091,1,2,76.18,5,1,1,511,New Customers,baki,Maaş kartı
+C01092,10,47,1587.58,3,4,4,344,Loyal Customers,gence,Fərdi
+C01093,110,38,1060.05,2,4,3,243,At Risk,baki,Premium
+C01094,5,32,2068.32,4,4,4,444,Loyal Customers,baki,Fərdi
+C01095,11,24,1146.9,3,3,3,333,Need Attention,sumqayit,Maaş kartı
+C01096,3,89,7913.139999999999,5,5,5,555,Champions,baki,Maaş kartı
+C01097,3,15,548.61,5,2,2,522,Potential Loyalists,baki,Fərdi
+C01098,20,83,2855.81,3,5,5,355,Loyal Customers,lenkeran,Maaş kartı
+C01099,119,46,784.38,1,4,3,143,At Risk,lenkeran,Maaş kartı
+C01100,1,22,591.42,5,3,2,532,Potential Loyalists,baki,Maaş kartı
+C01101,3,27,989.3199999999999,5,3,3,533,Potential Loyalists,baki,Fərdi
+C01102,1,67,6370.71,5,5,5,555,Champions,baki,Maaş kartı
+C01103,13,18,926.66,3,2,3,323,About to Sleep,mingecevir,Maaş kartı
+C01104,24,32,574.7,3,4,2,342,Loyal Customers,lenkeran,Fərdi
+C01105,20,18,525.12,3,2,2,322,About to Sleep,baki,Fərdi
+C01106,13,38,2053.9700000000003,3,4,4,344,Loyal Customers,mingecevir,Maaş kartı
+C01107,4,3,266.98,4,1,1,411,Promising,baki,Fərdi
+C01108,17,32,912.0,3,4,3,343,Loyal Customers,baki,Maaş kartı
+C01109,9,63,1691.53,3,5,4,354,Loyal Customers,sirvan,Maaş kartı
+C01110,253,9,144.54,1,2,1,121,Hibernating,baki,Maaş kartı
+C01111,249,5,185.91,1,1,1,111,Hibernating,baki,Fərdi
+C01112,277,9,288.35,1,2,2,122,Hibernating,baki,Fərdi
+C01113,6,37,1919.34,4,4,4,444,Loyal Customers,sumqayit,Maaş kartı
+C01114,15,22,1564.76,3,3,4,334,Need Attention,sirvan,Maaş kartı
+C01115,82,57,2284.94,2,5,4,254,Can't Lose Them,sirvan,Maaş kartı
+C01116,8,64,4101.8,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01117,349,2,58.31,1,1,1,111,Hibernating,baki,Maaş kartı
+C01118,156,60,1466.38,1,5,4,154,Can't Lose Them,mingecevir,Fərdi
+C01119,21,17,1079.92,3,2,3,323,About to Sleep,baki,Maaş kartı
+C01120,12,31,1075.33,3,3,3,333,Need Attention,seki,Fərdi
+C01121,21,34,1314.41,3,4,3,343,Loyal Customers,gence,Maaş kartı
+C01122,30,14,725.4200000000001,2,2,2,222,Hibernating,baki,Maaş kartı
+C01123,8,15,454.23,4,2,2,422,Potential Loyalists,lenkeran,Maaş kartı
+C01124,8,43,2196.98,4,4,4,444,Loyal Customers,baki,Fərdi
+C01125,2,47,2007.55,5,4,4,544,Champions,baki,Maaş kartı
+C01126,1,8,335.20000000000005,5,1,2,512,New Customers,sumqayit,Maaş kartı
+C01127,2,60,3199.04,5,5,5,555,Champions,baki,Maaş kartı
+C01128,1,196,9064.05,5,5,5,555,Champions,gence,Fərdi
+C01129,333,3,63.43,1,1,1,111,Hibernating,gence,Fərdi
+C01130,3,16,372.3,5,2,2,522,Potential Loyalists,sirvan,Maaş kartı
+C01131,16,40,2021.7,3,4,4,344,Loyal Customers,sirvan,Maaş kartı
+C01132,28,9,476.7,2,2,2,222,Hibernating,baki,Maaş kartı
+C01133,88,47,1850.29,2,4,4,244,At Risk,baki,Maaş kartı
+C01134,245,8,443.22999999999996,1,1,2,112,Hibernating,gence,Fərdi
+C01135,9,32,1410.5,3,4,3,343,Loyal Customers,sirvan,Maaş kartı
+C01136,73,12,342.21,2,2,2,222,Hibernating,baki,Fərdi
+C01137,2,12,316.62,5,2,2,522,Potential Loyalists,baki,Fərdi
+C01138,5,163,13492.46,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01139,2,81,5010.11,5,5,5,555,Champions,baki,Maaş kartı
+C01140,3,100,5594.73,5,5,5,555,Champions,gence,Fərdi
+C01141,7,61,3659.77,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01142,142,37,992.5,1,4,3,143,At Risk,mingecevir,Maaş kartı
+C01143,93,35,994.85,2,4,3,243,At Risk,lenkeran,Fərdi
+C01144,5,24,844.71,4,3,3,433,Potential Loyalists,lenkeran,Maaş kartı
+C01145,117,41,1173.27,2,4,3,243,At Risk,baki,Maaş kartı
+C01146,268,8,285.62,1,1,1,111,Hibernating,baki,Maaş kartı
+C01147,13,46,3034.35,3,4,5,345,Loyal Customers,mingecevir,Maaş kartı
+C01148,207,6,180.72,1,1,1,111,Hibernating,lenkeran,Fərdi
+C01149,128,43,1651.86,1,4,4,144,At Risk,baki,Fərdi
+C01150,79,8,212.51000000000002,2,1,1,211,Hibernating,seki,Fərdi
+C01151,8,44,3093.21,4,4,5,445,Loyal Customers,baki,Maaş kartı
+C01152,10,9,378.13,3,2,2,322,About to Sleep,seki,Maaş kartı
+C01153,4,2,266.91999999999996,4,1,1,411,Promising,baki,Maaş kartı
+C01154,29,41,2082.72,2,4,4,244,At Risk,baki,Maaş kartı
+C01156,1,81,11473.14,5,5,5,555,Champions,baki,Premium
+C01157,11,14,438.45,3,2,2,322,About to Sleep,baki,Fərdi
+C01159,8,6,201.14999999999998,4,1,1,411,Promising,baki,Maaş kartı
+C01160,1,47,2364.75,5,4,4,544,Champions,mingecevir,Fərdi
+C01161,25,7,214.66,3,1,1,311,About to Sleep,baki,Fərdi
+C01162,129,33,1732.3400000000001,1,4,4,144,At Risk,gence,Fərdi
+C01163,3,65,1783.87,5,5,4,554,Champions,lenkeran,Maaş kartı
+C01164,11,35,1825.19,3,4,4,344,Loyal Customers,baki,Fərdi
+C01165,286,7,138.81,1,1,1,111,Hibernating,baki,Maaş kartı
+C01166,46,16,348.15000000000003,2,2,2,222,Hibernating,lenkeran,Fərdi
+C01167,8,3,38.92,4,1,1,411,Promising,lenkeran,Fərdi
+C01168,82,56,1431.48,2,5,4,254,Can't Lose Them,sumqayit,Fərdi
+C01169,33,19,721.98,2,3,2,232,At Risk,lenkeran,Maaş kartı
+C01170,3,4,279.9,5,1,1,511,New Customers,baki,Maaş kartı
+C01171,10,6,129.23,3,1,1,311,About to Sleep,baki,Fərdi
+C01172,1,37,1102.52,5,4,3,543,Champions,gence,Fərdi
+C01173,20,4,748.09,3,1,3,313,About to Sleep,baki,Fərdi
+C01174,17,11,290.68,3,2,2,322,About to Sleep,mingecevir,Maaş kartı
+C01175,17,14,511.13,3,2,2,322,About to Sleep,baki,Fərdi
+C01176,19,32,1295.56,3,4,3,343,Loyal Customers,mingecevir,Fərdi
+C01177,219,6,125.5,1,1,1,111,Hibernating,baki,Maaş kartı
+C01178,3,131,5994.73,5,5,5,555,Champions,baki,Fərdi
+C01179,18,12,748.4300000000001,3,2,3,323,About to Sleep,baki,Fərdi
+C01180,1,25,815.13,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01181,8,6,162.69,4,1,1,411,Promising,mingecevir,Fərdi
+C01182,37,12,613.12,2,2,2,222,Hibernating,baki,Fərdi
+C01184,245,12,419.3,1,2,2,122,Hibernating,baki,Maaş kartı
+C01185,4,8,289.3,4,1,2,412,Promising,baki,Fərdi
+C01186,4,26,413.71,4,3,2,432,Potential Loyalists,lenkeran,Fərdi
+C01187,342,1,247.42,1,1,1,111,Hibernating,baki,Fərdi
+C01188,11,18,921.13,3,2,3,323,About to Sleep,sirvan,Fərdi
+C01189,7,11,377.15,4,2,2,422,Potential Loyalists,baki,Fərdi
+C01190,1,72,4453.91,5,5,5,555,Champions,gence,Fərdi
+C01191,2,148,14193.38,5,5,5,555,Champions,baki,Maaş kartı
+C01192,11,97,3671.2200000000003,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C01193,2,61,2174.93,5,5,4,554,Champions,seki,Premium
+C01194,30,20,566.88,2,3,2,232,At Risk,sirvan,Maaş kartı
+C01195,16,1,10.86,3,1,1,311,About to Sleep,seki,Fərdi
+C01196,1,49,3346.56,5,4,5,545,Champions,baki,Premium
+C01197,18,6,295.12,3,1,2,312,About to Sleep,baki,Fərdi
+C01198,82,21,627.3199999999999,2,3,2,232,At Risk,gence,Fərdi
+C01199,5,27,1054.76,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01200,13,23,1123.37,3,3,3,333,Need Attention,gence,Maaş kartı
+C01201,4,33,1293.75,4,4,3,443,Loyal Customers,sumqayit,Fərdi
+C01202,2,63,2498.14,5,5,4,554,Champions,sumqayit,Premium
+C01203,28,23,428.89,2,3,2,232,At Risk,lenkeran,Fərdi
+C01204,117,66,3437.64,2,5,5,255,Can't Lose Them,gence,Maaş kartı
+C01205,7,73,3064.09,4,5,5,455,Loyal Customers,baki,Premium
+C01206,8,27,1207.6599999999999,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01207,5,64,3619.59,4,5,5,455,Loyal Customers,sumqayit,Fərdi
+C01208,1,9,413.35,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C01209,17,15,525.61,3,2,2,322,About to Sleep,baki,Maaş kartı
+C01210,142,29,922.21,1,3,3,133,At Risk,baki,Maaş kartı
+C01212,116,39,1448.68,2,4,4,244,At Risk,lenkeran,Maaş kartı
+C01213,72,23,792.04,2,3,3,233,At Risk,sumqayit,Maaş kartı
+C01214,2,18,943.9599999999999,5,2,3,523,Potential Loyalists,baki,Maaş kartı
+C01215,10,37,2232.47,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C01216,141,26,1021.28,1,3,3,133,At Risk,sumqayit,Maaş kartı
+C01218,1,77,3928.52,5,5,5,555,Champions,sumqayit,Fərdi
+C01219,111,19,773.11,2,3,3,233,At Risk,gence,Fərdi
+C01221,5,43,3041.65,4,4,5,445,Loyal Customers,baki,Maaş kartı
+C01222,26,6,461.37,2,1,2,212,Hibernating,baki,Maaş kartı
+C01223,4,44,1548.57,4,4,4,444,Loyal Customers,seki,Fərdi
+C01224,6,17,1439.4399999999998,4,2,4,424,Potential Loyalists,gence,Fərdi
+C01225,6,123,12714.289999999999,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01227,352,2,198.51,1,1,1,111,Hibernating,baki,Maaş kartı
+C01228,9,25,749.83,3,3,3,333,Need Attention,baki,Fərdi
+C01229,7,40,1121.25,4,4,3,443,Loyal Customers,sirvan,Fərdi
+C01230,99,46,3373.24,2,4,5,245,At Risk,baki,Maaş kartı
+C01231,36,23,2201.0299999999997,2,3,4,234,At Risk,baki,Maaş kartı
+C01232,94,48,2502.26,2,4,4,244,At Risk,sumqayit,Maaş kartı
+C01233,1,87,5121.12,5,5,5,555,Champions,baki,Fərdi
+C01234,3,2,52.879999999999995,5,1,1,511,New Customers,gence,Maaş kartı
+C01235,318,2,86.49000000000001,1,1,1,111,Hibernating,baki,Fərdi
+C01237,258,5,109.15,1,1,1,111,Hibernating,baki,Fərdi
+C01238,4,47,2294.63,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C01239,67,23,969.14,2,3,3,233,At Risk,baki,Fərdi
+C01240,80,71,3057.44,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C01241,153,17,599.45,1,2,2,122,Hibernating,lenkeran,Maaş kartı
+C01242,209,9,213.03,1,2,1,121,Hibernating,baki,Maaş kartı
+C01243,12,44,2336.91,3,4,4,344,Loyal Customers,baki,Fərdi
+C01244,3,5,212.76999999999998,5,1,1,511,New Customers,baki,Maaş kartı
+C01245,4,32,1387.42,4,4,3,443,Loyal Customers,baki,Fərdi
+C01246,1,45,2763.5,5,4,5,545,Champions,baki,Fərdi
+C01247,1,28,1762.89,5,3,4,534,Potential Loyalists,sumqayit,Maaş kartı
+C01248,3,31,1757.12,5,3,4,534,Potential Loyalists,baki,Premium
+C01249,242,5,192.70999999999998,1,1,1,111,Hibernating,seki,Maaş kartı
+C01250,4,80,1860.3600000000001,4,5,4,454,Loyal Customers,seki,Maaş kartı
+C01251,7,2,146.0,4,1,1,411,Promising,baki,Maaş kartı
+C01252,25,25,2199.84,3,3,4,334,Need Attention,baki,Fərdi
+C01253,1,20,1432.59,5,3,4,534,Potential Loyalists,baki,Maaş kartı
+C01254,7,3,123.96,4,1,1,411,Promising,sumqayit,Maaş kartı
+C01255,144,52,1622.61,1,4,4,144,At Risk,baki,Fərdi
+C01256,236,8,191.27,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C01257,24,10,594.82,3,2,2,322,About to Sleep,mingecevir,Fərdi
+C01258,263,4,90.96000000000001,1,1,1,111,Hibernating,lenkeran,Fərdi
+C01259,6,12,524.77,4,2,2,422,Potential Loyalists,sumqayit,Maaş kartı
+C01260,3,17,913.93,5,2,3,523,Potential Loyalists,sirvan,Maaş kartı
+C01261,80,56,1866.22,2,5,4,254,Can't Lose Them,baki,Fərdi
+C01262,8,79,4639.22,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01263,3,22,820.18,5,3,3,533,Potential Loyalists,baki,Fərdi
+C01264,265,5,87.01,1,1,1,111,Hibernating,sirvan,Fərdi
+C01265,117,44,3168.01,2,4,5,245,At Risk,sumqayit,Maaş kartı
+C01266,63,80,1608.72,2,5,4,254,Can't Lose Them,lenkeran,Maaş kartı
+C01267,2,47,3190.21,5,4,5,545,Champions,baki,Fərdi
+C01268,291,2,89.88,1,1,1,111,Hibernating,sirvan,Fərdi
+C01269,105,50,2066.61,2,4,4,244,At Risk,baki,Fərdi
+C01270,7,41,1391.44,4,4,3,443,Loyal Customers,baki,Maaş kartı
+C01271,5,21,685.13,4,3,2,432,Potential Loyalists,sirvan,Fərdi
+C01272,76,9,346.31,2,2,2,222,Hibernating,baki,Maaş kartı
+C01273,6,169,10104.37,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01274,131,24,1567.61,1,3,4,134,At Risk,sumqayit,Maaş kartı
+C01275,18,75,3180.54,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C01276,3,220,15205.13,5,5,5,555,Champions,baki,Fərdi
+C01277,325,3,43.92,1,1,1,111,Hibernating,baki,Maaş kartı
+C01278,8,14,1018.1,4,2,3,423,Potential Loyalists,baki,Fərdi
+C01279,10,79,1243.6200000000001,3,5,3,353,Loyal Customers,lenkeran,Maaş kartı
+C01280,253,7,1268.78,1,1,3,113,Hibernating,sumqayit,Maaş kartı
+C01281,12,19,591.77,3,3,2,332,Need Attention,baki,Maaş kartı
+C01282,2,32,833.21,5,4,3,543,Champions,baki,Maaş kartı
+C01283,28,12,160.37,2,2,1,221,Hibernating,baki,Fərdi
+C01284,29,22,1481.71,2,3,4,234,At Risk,gence,Premium
+C01285,12,23,691.6,3,3,2,332,Need Attention,seki,Maaş kartı
+C01286,221,10,467.96999999999997,1,2,2,122,Hibernating,sirvan,Maaş kartı
+C01287,3,16,513.64,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C01289,8,1,23.86,4,1,1,411,Promising,baki,Fərdi
+C01290,310,5,250.21,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C01291,72,44,3675.18,2,4,5,245,At Risk,baki,Maaş kartı
+C01292,154,48,1739.22,1,4,4,144,At Risk,gence,Fərdi
+C01293,4,8,793.53,4,1,3,413,Promising,sumqayit,Fərdi
+C01294,323,2,86.27,1,1,1,111,Hibernating,baki,Maaş kartı
+C01295,19,24,1528.6299999999999,3,3,4,334,Need Attention,baki,Fərdi
+C01296,102,26,1726.07,2,3,4,234,At Risk,baki,Fərdi
+C01297,297,3,109.73,1,1,1,111,Hibernating,baki,Maaş kartı
+C01298,104,39,2221.15,2,4,4,244,At Risk,baki,Maaş kartı
+C01299,352,2,56.22,1,1,1,111,Hibernating,gence,Fərdi
+C01300,11,43,1550.52,3,4,4,344,Loyal Customers,baki,Fərdi
+C01302,8,50,1820.47,4,4,4,444,Loyal Customers,sumqayit,Maaş kartı
+C01303,4,25,1296.37,4,3,3,433,Potential Loyalists,mingecevir,Fərdi
+C01304,64,14,649.31,2,2,2,222,Hibernating,baki,Maaş kartı
+C01305,195,12,409.76,1,2,2,122,Hibernating,lenkeran,Fərdi
+C01306,149,24,930.22,1,3,3,133,At Risk,seki,Fərdi
+C01307,155,3,695.79,1,1,2,112,Hibernating,sumqayit,Maaş kartı
+C01308,5,68,2695.68,4,5,5,455,Loyal Customers,gence,Maaş kartı
+C01309,1,93,6567.13,5,5,5,555,Champions,baki,Fərdi
+C01310,6,55,4920.28,4,5,5,455,Loyal Customers,sirvan,Fərdi
+C01311,36,12,286.9,2,2,1,221,Hibernating,baki,Maaş kartı
+C01312,6,7,106.38000000000001,4,1,1,411,Promising,seki,Fərdi
+C01313,16,5,93.05000000000001,3,1,1,311,About to Sleep,sumqayit,Maaş kartı
+C01314,1,13,638.93,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C01315,20,28,1244.51,3,3,3,333,Need Attention,baki,Maaş kartı
+C01316,15,19,526.49,3,3,2,332,Need Attention,gence,Fərdi
+C01317,311,6,119.34,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C01318,78,52,2429.14,2,4,4,244,At Risk,baki,Fərdi
+C01319,3,42,2659.24,5,4,4,544,Champions,mingecevir,Maaş kartı
+C01320,5,139,6975.31,4,5,5,455,Loyal Customers,lenkeran,Maaş kartı
+C01321,343,3,46.61,1,1,1,111,Hibernating,baki,Fərdi
+C01322,4,128,9668.65,4,5,5,455,Loyal Customers,baki,Fərdi
+C01323,8,37,2371.71,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C01324,283,7,187.68,1,1,1,111,Hibernating,mingecevir,Maaş kartı
+C01325,3,32,2285.12,5,4,4,544,Champions,baki,Maaş kartı
+C01326,78,54,1213.01,2,5,3,253,Can't Lose Them,seki,Fərdi
+C01327,9,205,8940.27,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C01328,4,98,4415.82,4,5,5,455,Loyal Customers,sumqayit,Premium
+C01329,2,57,2684.61,5,5,5,555,Champions,baki,Fərdi
+C01330,51,18,733.62,2,2,3,223,Hibernating,baki,Maaş kartı
+C01331,14,30,1195.85,3,3,3,333,Need Attention,mingecevir,Maaş kartı
+C01332,148,43,2940.45,1,4,5,145,At Risk,baki,Maaş kartı
+C01333,155,31,1208.74,1,3,3,133,At Risk,sumqayit,Maaş kartı
+C01334,4,7,136.59,4,1,1,411,Promising,sirvan,Fərdi
+C01335,56,8,323.82,2,1,2,212,Hibernating,sirvan,Maaş kartı
+C01336,2,46,1099.32,5,4,3,543,Champions,lenkeran,Fərdi
+C01337,9,46,2186.55,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C01338,7,43,2080.16,4,4,4,444,Loyal Customers,sumqayit,Fərdi
+C01339,6,17,584.1800000000001,4,2,2,422,Potential Loyalists,seki,Premium
+C01340,2,64,3374.17,5,5,5,555,Champions,baki,Premium
+C01341,105,55,2661.44,2,5,4,254,Can't Lose Them,baki,Maaş kartı
+C01342,16,44,1962.33,3,4,4,344,Loyal Customers,lenkeran,Maaş kartı
+C01343,9,76,7272.18,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C01344,16,5,162.82,3,1,1,311,About to Sleep,sumqayit,Maaş kartı
+C01345,263,5,126.9,1,1,1,111,Hibernating,sirvan,Fərdi
+C01346,7,64,1916.59,4,5,4,454,Loyal Customers,sumqayit,Maaş kartı
+C01347,76,63,6862.21,2,5,5,255,Can't Lose Them,baki,Fərdi
+C01348,8,3,227.53,4,1,1,411,Promising,baki,Fərdi
+C01349,45,13,812.24,2,2,3,223,Hibernating,baki,Maaş kartı
+C01350,10,12,396.3,3,2,2,322,About to Sleep,baki,Fərdi
+C01351,5,29,1053.9,4,3,3,433,Potential Loyalists,mingecevir,Maaş kartı
+C01352,51,16,281.17,2,2,1,221,Hibernating,lenkeran,Fərdi
+C01353,8,35,2726.72,4,4,5,445,Loyal Customers,baki,Fərdi
+C01354,2,114,7008.44,5,5,5,555,Champions,baki,Premium
+C01355,321,3,39.34,1,1,1,111,Hibernating,seki,Maaş kartı
+C01356,74,54,2970.25,2,5,5,255,Can't Lose Them,baki,Fərdi
+C01357,13,33,2157.73,3,4,4,344,Loyal Customers,sumqayit,Fərdi
+C01358,21,61,3182.43,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C01359,1,38,3526.72,5,4,5,545,Champions,gence,Premium
+C01360,7,54,3608.55,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01361,87,27,2345.0099999999998,2,3,4,234,At Risk,gence,Fərdi
+C01362,2,79,5404.61,5,5,5,555,Champions,baki,Fərdi
+C01363,5,83,4937.65,4,5,5,455,Loyal Customers,sumqayit,Premium
+C01364,8,14,1669.8999999999999,4,2,4,424,Potential Loyalists,baki,Fərdi
+C01365,1,41,1387.91,5,4,3,543,Champions,baki,Fərdi
+C01366,8,116,10247.73,4,5,5,455,Loyal Customers,sumqayit,Premium
+C01368,21,22,827.19,3,3,3,333,Need Attention,baki,Maaş kartı
+C01369,32,15,868.81,2,2,3,223,Hibernating,baki,Maaş kartı
+C01370,3,5,230.13,5,1,1,511,New Customers,baki,Fərdi
+C01371,8,12,468.99,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C01372,6,17,582.53,4,2,2,422,Potential Loyalists,sirvan,Fərdi
+C01373,127,60,2322.34,1,5,4,154,Can't Lose Them,baki,Fərdi
+C01374,10,7,151.96,3,1,1,311,About to Sleep,lenkeran,Fərdi
+C01375,2,75,3187.09,5,5,5,555,Champions,sirvan,Fərdi
+C01376,4,1,37.09,4,1,1,411,Promising,baki,Fərdi
+C01377,71,39,1449.6,2,4,4,244,At Risk,gence,Fərdi
+C01378,3,62,1625.83,5,5,4,554,Champions,seki,Premium
+C01379,121,45,2874.2999999999997,1,4,5,145,At Risk,gence,Maaş kartı
+C01380,4,3,61.74,4,1,1,411,Promising,baki,Maaş kartı
+C01381,11,38,1905.05,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C01382,6,4,68.48,4,1,1,411,Promising,baki,Fərdi
+C01383,2,47,3942.5,5,4,5,545,Champions,sumqayit,Maaş kartı
+C01384,135,26,1089.21,1,3,3,133,At Risk,sirvan,Maaş kartı
+C01385,1,10,218.79000000000002,5,2,1,521,Potential Loyalists,sirvan,Maaş kartı
+C01386,322,3,125.18,1,1,1,111,Hibernating,baki,Maaş kartı
+C01387,79,95,5109.06,2,5,5,255,Can't Lose Them,gence,Maaş kartı
+C01388,15,42,4828.88,3,4,5,345,Loyal Customers,baki,Maaş kartı
+C01389,178,15,630.47,1,2,2,122,Hibernating,seki,Fərdi
+C01390,163,56,3526.38,1,5,5,155,Can't Lose Them,baki,Fərdi
+C01392,105,35,1042.5,2,4,3,243,At Risk,lenkeran,Fərdi
+C01393,2,119,3869.5,5,5,5,555,Champions,baki,Maaş kartı
+C01394,71,33,994.6600000000001,2,4,3,243,At Risk,baki,Fərdi
+C01395,196,7,174.13,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C01396,4,12,704.35,4,2,2,422,Potential Loyalists,baki,Maaş kartı
+C01397,19,96,5151.58,3,5,5,355,Loyal Customers,sumqayit,Premium
+C01398,12,16,305.51,3,2,2,322,About to Sleep,seki,Premium
+C01399,92,45,2885.6,2,4,5,245,At Risk,sumqayit,Maaş kartı
+C01400,97,37,1506.37,2,4,4,244,At Risk,baki,Maaş kartı
+C01401,86,9,477.32,2,2,2,222,Hibernating,baki,Maaş kartı
+C01403,7,43,2042.16,4,4,4,444,Loyal Customers,sirvan,Maaş kartı
+C01404,161,15,1003.7299999999999,1,2,3,123,Hibernating,baki,Maaş kartı
+C01405,20,28,1420.75,3,3,3,333,Need Attention,baki,Fərdi
+C01406,79,51,4114.45,2,4,5,245,At Risk,baki,Fərdi
+C01407,29,1,8.16,2,1,1,211,Hibernating,sirvan,Maaş kartı
+C01408,7,47,2266.96,4,4,4,444,Loyal Customers,baki,Fərdi
+C01409,89,22,573.72,2,3,2,232,At Risk,lenkeran,Maaş kartı
+C01410,19,18,892.24,3,2,3,323,About to Sleep,gence,Maaş kartı
+C01411,309,1,6.19,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C01412,8,47,2501.76,4,4,4,444,Loyal Customers,sirvan,Maaş kartı
+C01413,2,4,109.9,5,1,1,511,New Customers,lenkeran,Fərdi
+C01414,3,55,1790.12,5,5,4,554,Champions,sirvan,Premium
+C01415,2,33,824.97,5,4,3,543,Champions,baki,Fərdi
+C01416,4,57,2193.7400000000002,4,5,4,454,Loyal Customers,mingecevir,Fərdi
+C01417,1,34,1769.64,5,4,4,544,Champions,sumqayit,Fərdi
+C01418,4,7,214.17000000000002,4,1,1,411,Promising,sumqayit,Maaş kartı
+C01419,139,38,1352.77,1,4,3,143,At Risk,seki,Maaş kartı
+C01420,78,7,209.28,2,1,1,211,Hibernating,sirvan,Fərdi
+C01421,5,50,2321.85,4,4,4,444,Loyal Customers,gence,Fərdi
+C01422,3,73,3253.76,5,5,5,555,Champions,baki,Maaş kartı
+C01423,3,49,3208.96,5,4,5,545,Champions,baki,Maaş kartı
+C01425,4,103,5839.78,4,5,5,455,Loyal Customers,baki,Fərdi
+C01426,13,2,99.25,3,1,1,311,About to Sleep,baki,Fərdi
+C01427,1,101,6096.29,5,5,5,555,Champions,baki,Fərdi
+C01428,8,66,3944.41,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01429,6,58,2860.07,4,5,5,455,Loyal Customers,mingecevir,Maaş kartı
+C01430,80,52,3449.57,2,4,5,245,At Risk,baki,Fərdi
+C01432,17,96,3363.28,3,5,5,355,Loyal Customers,sumqayit,Maaş kartı
+C01433,187,6,390.79,1,1,2,112,Hibernating,baki,Fərdi
+C01434,1,25,1074.45,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01435,70,102,3808.6,2,5,5,255,Can't Lose Them,baki,Maaş kartı
+C01436,303,4,148.08,1,1,1,111,Hibernating,sirvan,Fərdi
+C01437,6,51,1354.85,4,4,3,443,Loyal Customers,baki,Maaş kartı
+C01438,1,71,8007.34,5,5,5,555,Champions,baki,Premium
+C01439,6,121,6862.45,4,5,5,455,Loyal Customers,sirvan,Premium
+C01440,96,20,905.3399999999999,2,3,3,233,At Risk,sirvan,Maaş kartı
+C01441,185,16,623.87,1,2,2,122,Hibernating,baki,Maaş kartı
+C01442,3,30,1306.77,5,3,3,533,Potential Loyalists,baki,Fərdi
+C01443,139,42,2192.78,1,4,4,144,At Risk,baki,Maaş kartı
+C01444,3,5,308.18,5,1,2,512,New Customers,baki,Fərdi
+C01445,4,38,1361.15,4,4,3,443,Loyal Customers,baki,Maaş kartı
+C01446,27,8,208.31,2,1,1,211,Hibernating,sumqayit,Maaş kartı
+C01447,1,25,1038.72,5,3,3,533,Potential Loyalists,seki,Fərdi
+C01448,226,8,236.63,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C01449,1,47,2663.34,5,4,4,544,Champions,sumqayit,Fərdi
+C01450,5,83,3490.14,4,5,5,455,Loyal Customers,baki,Fərdi
+C01451,6,40,1993.58,4,4,4,444,Loyal Customers,lenkeran,Fərdi
+C01452,25,9,234.13,3,2,1,321,About to Sleep,sumqayit,Maaş kartı
+C01453,321,1,35.05,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C01454,317,2,51.74,1,1,1,111,Hibernating,sirvan,Fərdi
+C01455,18,34,1859.11,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C01456,148,33,1673.1,1,4,4,144,At Risk,baki,Fərdi
+C01457,16,58,4464.97,3,5,5,355,Loyal Customers,baki,Fərdi
+C01459,143,31,1244.08,1,3,3,133,At Risk,sirvan,Maaş kartı
+C01460,88,31,1462.5,2,3,4,234,At Risk,baki,Fərdi
+C01461,3,18,719.01,5,2,2,522,Potential Loyalists,mingecevir,Fərdi
+C01462,107,28,1727.37,2,3,4,234,At Risk,sumqayit,Maaş kartı
+C01463,344,1,5.36,1,1,1,111,Hibernating,baki,Fərdi
+C01465,6,119,7341.08,4,5,5,455,Loyal Customers,gence,Premium
+C01466,1,28,1160.32,5,3,3,533,Potential Loyalists,gence,Maaş kartı
+C01467,6,23,1136.43,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01468,4,27,1276.1399999999999,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01469,48,18,787.82,2,2,3,223,Hibernating,gence,Fərdi
+C01470,1,35,2268.1,5,4,4,544,Champions,baki,Maaş kartı
+C01471,322,5,230.99,1,1,1,111,Hibernating,sirvan,Fərdi
+C01473,5,9,362.31,4,2,2,422,Potential Loyalists,baki,Fərdi
+C01474,5,19,780.17,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01475,8,18,968.97,4,2,3,423,Potential Loyalists,baki,Premium
+C01476,283,10,446.73,1,2,2,122,Hibernating,baki,Maaş kartı
+C01477,2,115,9428.89,5,5,5,555,Champions,baki,Maaş kartı
+C01478,4,43,1453.41,4,4,4,444,Loyal Customers,sirvan,Maaş kartı
+C01479,1,44,2870.2,5,4,5,545,Champions,baki,Fərdi
+C01480,126,23,759.55,1,3,3,133,At Risk,baki,Maaş kartı
+C01481,3,3,178.16,5,1,1,511,New Customers,baki,Fərdi
+C01482,20,30,1907.41,3,3,4,334,Need Attention,baki,Maaş kartı
+C01483,21,13,470.4,3,2,2,322,About to Sleep,sumqayit,Fərdi
+C01484,42,6,177.08,2,1,1,211,Hibernating,baki,Maaş kartı
+C01485,218,6,300.9,1,1,2,112,Hibernating,gence,Fərdi
+C01486,93,19,497.98,2,3,2,232,At Risk,baki,Fərdi
+C01487,1,68,2045.0,5,5,4,554,Champions,sirvan,Fərdi
+C01488,25,1,34.16,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01489,1,20,647.22,5,3,2,532,Potential Loyalists,seki,Maaş kartı
+C01490,5,16,970.87,4,2,3,423,Potential Loyalists,baki,Fərdi
+C01491,12,12,435.54,3,2,2,322,About to Sleep,baki,Maaş kartı
+C01492,2,17,440.03999999999996,5,2,2,522,Potential Loyalists,lenkeran,Fərdi
+C01493,9,17,433.56,3,2,2,322,About to Sleep,gence,Maaş kartı
+C01494,4,17,388.07000000000005,4,2,2,422,Potential Loyalists,mingecevir,Maaş kartı
+C01495,40,23,1783.48,2,3,4,234,At Risk,baki,Fərdi
+C01496,152,57,4425.37,1,5,5,155,Can't Lose Them,gence,Fərdi
+C01497,1,56,2637.2,5,5,4,554,Champions,lenkeran,Fərdi
+C01498,3,4,97.63,5,1,1,511,New Customers,gence,Maaş kartı
+C01499,6,33,1238.03,4,4,3,443,Loyal Customers,baki,Fərdi
+C01500,7,4,294.7,4,1,2,412,Promising,gence,Fərdi
+C01501,23,33,1462.24,3,4,4,344,Loyal Customers,gence,Maaş kartı
+C01502,12,15,657.11,3,2,2,322,About to Sleep,sirvan,Maaş kartı
+C01503,12,41,3107.26,3,4,5,345,Loyal Customers,baki,Maaş kartı
+C01504,12,22,715.13,3,3,2,332,Need Attention,baki,Fərdi
+C01505,16,6,232.5,3,1,1,311,About to Sleep,lenkeran,Maaş kartı
+C01507,121,47,1701.52,1,4,4,144,At Risk,gence,Maaş kartı
+C01508,10,18,661.66,3,2,2,322,About to Sleep,baki,Fərdi
+C01509,28,10,311.04999999999995,2,2,2,222,Hibernating,baki,Fərdi
+C01510,245,4,130.56,1,1,1,111,Hibernating,mingecevir,Maaş kartı
+C01511,87,12,506.0,2,2,2,222,Hibernating,baki,Maaş kartı
+C01512,21,3,197.16,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01513,230,7,148.1,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C01514,9,66,3287.16,3,5,5,355,Loyal Customers,mingecevir,Maaş kartı
+C01515,151,21,1088.68,1,3,3,133,At Risk,seki,Fərdi
+C01516,9,9,302.99,3,2,2,322,About to Sleep,baki,Maaş kartı
+C01517,31,47,2420.36,2,4,4,244,At Risk,baki,Maaş kartı
+C01518,12,33,1696.78,3,4,4,344,Loyal Customers,sirvan,Maaş kartı
+C01520,350,2,84.25,1,1,1,111,Hibernating,baki,Fərdi
+C01521,334,4,131.03,1,1,1,111,Hibernating,baki,Maaş kartı
+C01522,14,23,393.59000000000003,3,3,2,332,Need Attention,sumqayit,Maaş kartı
+C01523,2,8,328.88,5,1,2,512,New Customers,seki,Maaş kartı
+C01524,26,12,175.93,2,2,1,221,Hibernating,mingecevir,Fərdi
+C01525,264,3,73.3,1,1,1,111,Hibernating,gence,Fərdi
+C01526,307,3,101.16,1,1,1,111,Hibernating,baki,Maaş kartı
+C01527,22,33,1882.59,3,4,4,344,Loyal Customers,baki,Fərdi
+C01528,195,6,326.14,1,1,2,112,Hibernating,baki,Fərdi
+C01529,3,163,8126.14,5,5,5,555,Champions,baki,Maaş kartı
+C01530,20,4,90.75999999999999,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01531,7,38,4130.65,4,4,5,445,Loyal Customers,baki,Fərdi
+C01532,86,52,3410.87,2,4,5,245,At Risk,baki,Fərdi
+C01533,5,30,1597.24,4,3,4,434,Potential Loyalists,sumqayit,Maaş kartı
+C01534,11,2,75.39,3,1,1,311,About to Sleep,gence,Maaş kartı
+C01535,327,6,225.55,1,1,1,111,Hibernating,baki,Maaş kartı
+C01536,316,2,24.32,1,1,1,111,Hibernating,baki,Maaş kartı
+C01537,4,83,4184.04,4,5,5,455,Loyal Customers,mingecevir,Fərdi
+C01538,3,36,1855.48,5,4,4,544,Champions,mingecevir,Fərdi
+C01539,139,22,707.86,1,3,2,132,At Risk,lenkeran,Fərdi
+C01540,6,43,1686.94,4,4,4,444,Loyal Customers,baki,Premium
+C01542,3,44,2317.0,5,4,4,544,Champions,baki,Maaş kartı
+C01543,9,1,34.55,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01544,10,21,1645.73,3,3,4,334,Need Attention,baki,Maaş kartı
+C01545,2,25,1160.8600000000001,5,3,3,533,Potential Loyalists,baki,Fərdi
+C01546,82,52,2092.71,2,4,4,244,At Risk,baki,Maaş kartı
+C01547,30,22,1576.06,2,3,4,234,At Risk,baki,Maaş kartı
+C01548,313,2,71.83,1,1,1,111,Hibernating,mingecevir,Fərdi
+C01549,12,31,1017.51,3,3,3,333,Need Attention,baki,Fərdi
+C01550,294,5,230.0,1,1,1,111,Hibernating,baki,Maaş kartı
+C01551,2,43,2152.7599999999998,5,4,4,544,Champions,baki,Fərdi
+C01552,2,55,3371.18,5,5,5,555,Champions,baki,Fərdi
+C01553,25,24,1368.1,3,3,3,333,Need Attention,baki,Premium
+C01554,12,14,662.9499999999999,3,2,2,322,About to Sleep,baki,Fərdi
+C01555,7,25,1401.04,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01556,85,20,955.22,2,3,3,233,At Risk,mingecevir,Maaş kartı
+C01557,53,13,537.28,2,2,2,222,Hibernating,sirvan,Maaş kartı
+C01560,306,2,68.28,1,1,1,111,Hibernating,lenkeran,Fərdi
+C01561,81,6,197.68,2,1,1,211,Hibernating,sirvan,Maaş kartı
+C01562,4,78,3514.31,4,5,5,455,Loyal Customers,sumqayit,Fərdi
+C01563,9,41,1472.94,3,4,4,344,Loyal Customers,seki,Maaş kartı
+C01564,144,18,582.71,1,2,2,122,Hibernating,seki,Fərdi
+C01565,8,190,12384.01,4,5,5,455,Loyal Customers,mingecevir,Fərdi
+C01566,3,19,909.9,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01567,3,66,4997.9800000000005,5,5,5,555,Champions,baki,Premium
+C01568,8,36,1798.1,4,4,4,444,Loyal Customers,baki,Fərdi
+C01569,1,32,1671.78,5,4,4,544,Champions,baki,Maaş kartı
+C01570,11,16,564.14,3,2,2,322,About to Sleep,baki,Maaş kartı
+C01571,4,146,13462.619999999999,4,5,5,455,Loyal Customers,baki,Premium
+C01572,2,80,2168.89,5,5,4,554,Champions,sumqayit,Fərdi
+C01573,1,3,55.63,5,1,1,511,New Customers,sumqayit,Maaş kartı
+C01574,97,17,704.4300000000001,2,2,2,222,Hibernating,lenkeran,Fərdi
+C01575,2,26,1116.31,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01576,1,90,4579.58,5,5,5,555,Champions,baki,Maaş kartı
+C01577,81,25,662.8,2,3,2,232,At Risk,mingecevir,Fərdi
+C01578,260,6,130.67000000000002,1,1,1,111,Hibernating,lenkeran,Fərdi
+C01579,10,58,2851.58,3,5,5,355,Loyal Customers,sirvan,Premium
+C01580,2,34,737.51,5,4,3,543,Champions,seki,Maaş kartı
+C01581,95,15,545.5,2,2,2,222,Hibernating,seki,Maaş kartı
+C01582,25,29,693.49,3,3,2,332,Need Attention,baki,Fərdi
+C01583,279,6,537.28,1,1,2,112,Hibernating,baki,Maaş kartı
+C01584,4,55,1617.66,4,5,4,454,Loyal Customers,baki,Maaş kartı
+C01585,17,9,394.55,3,2,2,322,About to Sleep,sumqayit,Maaş kartı
+C01586,16,20,1318.32,3,3,3,333,Need Attention,sirvan,Fərdi
+C01587,253,7,290.58000000000004,1,1,2,112,Hibernating,baki,Maaş kartı
+C01588,14,3,129.10000000000002,3,1,1,311,About to Sleep,sumqayit,Fərdi
+C01589,136,42,1373.8,1,4,3,143,At Risk,baki,Maaş kartı
+C01590,6,25,1190.83,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01591,16,46,1970.76,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C01592,62,6,443.21000000000004,2,1,2,212,Hibernating,baki,Maaş kartı
+C01593,1,112,7675.69,5,5,5,555,Champions,sirvan,Fərdi
+C01594,26,32,3168.06,2,4,5,245,At Risk,baki,Maaş kartı
+C01595,46,12,320.8,2,2,2,222,Hibernating,lenkeran,Maaş kartı
+C01596,34,17,1170.79,2,2,3,223,Hibernating,gence,Premium
+C01597,296,5,592.9300000000001,1,1,2,112,Hibernating,baki,Maaş kartı
+C01598,322,2,51.41,1,1,1,111,Hibernating,baki,Maaş kartı
+C01599,107,55,1816.06,2,5,4,254,Can't Lose Them,lenkeran,Maaş kartı
+C01600,118,22,906.51,2,3,3,233,At Risk,baki,Premium
+C01601,1,67,799.49,5,5,3,553,Champions,seki,Fərdi
+C01602,6,54,4261.42,4,5,5,455,Loyal Customers,baki,Fərdi
+C01603,1,16,406.3,5,2,2,522,Potential Loyalists,gence,Fərdi
+C01604,321,2,119.28999999999999,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C01605,43,14,358.12,2,2,2,222,Hibernating,baki,Fərdi
+C01606,336,2,112.50999999999999,1,1,1,111,Hibernating,baki,Fərdi
+C01607,15,9,460.87,3,2,2,322,About to Sleep,sirvan,Maaş kartı
+C01608,107,53,2029.57,2,5,4,254,Can't Lose Them,baki,Maaş kartı
+C01609,126,29,1037.76,1,3,3,133,At Risk,baki,Fərdi
+C01611,10,29,1666.22,3,3,4,334,Need Attention,baki,Fərdi
+C01612,9,13,536.98,3,2,2,322,About to Sleep,mingecevir,Fərdi
+C01613,5,35,1182.92,4,4,3,443,Loyal Customers,mingecevir,Fərdi
+C01614,148,22,517.84,1,3,2,132,At Risk,baki,Fərdi
+C01615,128,49,1736.6399999999999,1,4,4,144,At Risk,lenkeran,Maaş kartı
+C01616,214,7,134.2,1,1,1,111,Hibernating,baki,Maaş kartı
+C01617,45,10,532.76,2,2,2,222,Hibernating,baki,Fərdi
+C01618,26,14,533.12,2,2,2,222,Hibernating,sumqayit,Maaş kartı
+C01619,21,29,872.74,3,3,3,333,Need Attention,sirvan,Maaş kartı
+C01620,98,32,1297.82,2,4,3,243,At Risk,baki,Maaş kartı
+C01621,89,19,857.77,2,3,3,233,At Risk,baki,Maaş kartı
+C01622,13,18,434.51,3,2,2,322,About to Sleep,baki,Premium
+C01623,8,9,388.38,4,2,2,422,Potential Loyalists,lenkeran,Fərdi
+C01624,6,53,4529.13,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01625,34,12,232.62,2,2,1,221,Hibernating,baki,Fərdi
+C01626,28,35,1599.43,2,4,4,244,At Risk,mingecevir,Maaş kartı
+C01627,23,13,592.02,3,2,2,322,About to Sleep,baki,Fərdi
+C01628,46,14,593.55,2,2,2,222,Hibernating,baki,Fərdi
+C01629,2,79,2846.32,5,5,5,555,Champions,baki,Premium
+C01630,339,1,19.94,1,1,1,111,Hibernating,baki,Maaş kartı
+C01631,26,14,846.63,2,2,3,223,Hibernating,baki,Premium
+C01632,23,11,258.99,3,2,1,321,About to Sleep,lenkeran,Fərdi
+C01633,288,4,254.39999999999998,1,1,1,111,Hibernating,gence,Fərdi
+C01634,20,37,1303.46,3,4,3,343,Loyal Customers,gence,Maaş kartı
+C01635,102,23,1028.96,2,3,3,233,At Risk,sirvan,Fərdi
+C01636,13,31,912.87,3,3,3,333,Need Attention,baki,Fərdi
+C01637,4,17,821.05,4,2,3,423,Potential Loyalists,baki,Maaş kartı
+C01638,248,12,260.72,1,2,1,121,Hibernating,seki,Fərdi
+C01639,3,113,10333.22,5,5,5,555,Champions,baki,Premium
+C01640,13,22,1198.97,3,3,3,333,Need Attention,gence,Premium
+C01642,10,33,3339.15,3,4,5,345,Loyal Customers,baki,Maaş kartı
+C01643,81,37,2008.76,2,4,4,244,At Risk,baki,Fərdi
+C01644,74,75,4400.44,2,5,5,255,Can't Lose Them,baki,Fərdi
+C01645,2,110,5639.67,5,5,5,555,Champions,baki,Fərdi
+C01646,98,48,1504.99,2,4,4,244,At Risk,baki,Maaş kartı
+C01647,1,50,1885.71,5,4,4,544,Champions,baki,Maaş kartı
+C01648,12,12,256.79,3,2,1,321,About to Sleep,mingecevir,Maaş kartı
+C01649,18,15,683.64,3,2,2,322,About to Sleep,seki,Maaş kartı
+C01650,101,30,1448.29,2,3,4,234,At Risk,lenkeran,Maaş kartı
+C01651,14,14,1019.98,3,2,3,323,About to Sleep,baki,Fərdi
+C01652,161,33,1249.46,1,4,3,143,At Risk,baki,Maaş kartı
+C01653,3,20,987.78,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01654,50,23,1669.24,2,3,4,234,At Risk,baki,Fərdi
+C01655,6,26,835.46,4,3,3,433,Potential Loyalists,sirvan,Fərdi
+C01656,336,4,87.36,1,1,1,111,Hibernating,baki,Maaş kartı
+C01657,11,12,899.58,3,2,3,323,About to Sleep,baki,Fərdi
+C01658,6,61,1627.9,4,5,4,454,Loyal Customers,lenkeran,Maaş kartı
+C01659,13,26,1512.72,3,3,4,334,Need Attention,baki,Fərdi
+C01660,141,67,2775.83,1,5,5,155,Can't Lose Them,baki,Maaş kartı
+C01661,1,18,714.26,5,2,2,522,Potential Loyalists,baki,Maaş kartı
+C01662,3,69,5141.5199999999995,5,5,5,555,Champions,gence,Premium
+C01663,2,10,345.1,5,2,2,522,Potential Loyalists,mingecevir,Maaş kartı
+C01664,2,78,3306.16,5,5,5,555,Champions,baki,Fərdi
+C01665,5,41,1429.95,4,4,4,444,Loyal Customers,seki,Maaş kartı
+C01666,2,101,5584.3099999999995,5,5,5,555,Champions,lenkeran,Fərdi
+C01667,7,56,3597.87,4,5,5,455,Loyal Customers,lenkeran,Maaş kartı
+C01669,8,18,1054.49,4,2,3,423,Potential Loyalists,baki,Fərdi
+C01670,7,6,200.57999999999998,4,1,1,411,Promising,lenkeran,Maaş kartı
+C01671,10,4,255.74,3,1,1,311,About to Sleep,baki,Fərdi
+C01672,3,12,407.21,5,2,2,522,Potential Loyalists,sumqayit,Fərdi
+C01673,31,27,1726.9299999999998,2,3,4,234,At Risk,mingecevir,Maaş kartı
+C01674,6,28,1412.47,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01676,42,16,1777.4799999999998,2,2,4,224,Hibernating,sirvan,Maaş kartı
+C01677,71,56,1970.41,2,5,4,254,Can't Lose Them,gence,Maaş kartı
+C01678,96,21,1414.74,2,3,3,233,At Risk,baki,Maaş kartı
+C01679,39,23,827.24,2,3,3,233,At Risk,seki,Maaş kartı
+C01680,73,27,1206.22,2,3,3,233,At Risk,sumqayit,Maaş kartı
+C01681,1,56,1694.16,5,5,4,554,Champions,mingecevir,Fərdi
+C01683,6,46,1566.85,4,4,4,444,Loyal Customers,mingecevir,Fərdi
+C01684,266,12,360.67,1,2,2,122,Hibernating,baki,Maaş kartı
+C01685,2,4,100.74,5,1,1,511,New Customers,baki,Fərdi
+C01686,3,95,8136.6,5,5,5,555,Champions,baki,Fərdi
+C01687,67,4,161.35,2,1,1,211,Hibernating,baki,Maaş kartı
+C01688,5,92,7534.42,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01689,8,68,3071.69,4,5,5,455,Loyal Customers,sumqayit,Fərdi
+C01690,4,122,6409.87,4,5,5,455,Loyal Customers,baki,Fərdi
+C01691,2,89,2253.46,5,5,4,554,Champions,mingecevir,Maaş kartı
+C01692,66,31,467.69,2,3,2,232,At Risk,seki,Fərdi
+C01693,2,72,3140.71,5,5,5,555,Champions,baki,Fərdi
+C01694,5,112,5480.78,4,5,5,455,Loyal Customers,gence,Premium
+C01695,252,1,22.75,1,1,1,111,Hibernating,gence,Maaş kartı
+C01696,97,46,1546.19,2,4,4,244,At Risk,sumqayit,Fərdi
+C01697,149,36,3256.51,1,4,5,145,At Risk,baki,Fərdi
+C01698,1,164,10957.78,5,5,5,555,Champions,mingecevir,Premium
+C01699,11,7,234.16,3,1,1,311,About to Sleep,sirvan,Maaş kartı
+C01700,236,8,173.09,1,1,1,111,Hibernating,gence,Maaş kartı
+C01701,334,1,97.23,1,1,1,111,Hibernating,seki,Fərdi
+C01702,1,46,1534.53,5,4,4,544,Champions,sirvan,Maaş kartı
+C01703,3,71,3171.38,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01704,9,54,2789.86,3,5,5,355,Loyal Customers,gence,Maaş kartı
+C01705,78,9,302.75,2,2,2,222,Hibernating,baki,Fərdi
+C01706,5,58,2760.86,4,5,5,455,Loyal Customers,sirvan,Fərdi
+C01708,1,37,1886.99,5,4,4,544,Champions,baki,Maaş kartı
+C01709,1,11,135.61,5,2,1,521,Potential Loyalists,seki,Fərdi
+C01710,1,49,2209.52,5,4,4,544,Champions,baki,Maaş kartı
+C01711,5,38,2447.15,4,4,4,444,Loyal Customers,mingecevir,Maaş kartı
+C01712,113,12,585.36,2,2,2,222,Hibernating,baki,Fərdi
+C01713,5,20,992.37,4,3,3,433,Potential Loyalists,sirvan,Maaş kartı
+C01714,342,2,31.259999999999998,1,1,1,111,Hibernating,seki,Maaş kartı
+C01715,23,8,206.2,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01716,229,11,417.72,1,2,2,122,Hibernating,mingecevir,Fərdi
+C01717,3,75,6045.23,4,5,5,455,Loyal Customers,baki,Premium
+C01718,7,11,992.12,4,2,3,423,Potential Loyalists,sumqayit,Maaş kartı
+C01719,15,9,204.41,3,2,1,321,About to Sleep,gence,Fərdi
+C01720,125,50,1715.79,1,4,4,144,At Risk,lenkeran,Fərdi
+C01721,333,1,40.65,1,1,1,111,Hibernating,baki,Fərdi
+C01722,12,3,52.75,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01723,6,22,1287.19,4,3,3,433,Potential Loyalists,gence,Maaş kartı
+C01724,7,110,4234.36,4,5,5,455,Loyal Customers,sumqayit,Premium
+C01725,1,2,39.52,5,1,1,511,New Customers,baki,Premium
+C01726,113,35,1431.1200000000001,2,4,4,244,At Risk,baki,Premium
+C01727,119,3,121.52,1,1,1,111,Hibernating,baki,Maaş kartı
+C01728,1,107,3070.47,5,5,5,555,Champions,lenkeran,Premium
+C01729,6,55,4248.01,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01730,120,34,1852.35,1,4,4,144,At Risk,baki,Maaş kartı
+C01731,2,62,4595.54,5,5,5,555,Champions,sirvan,Fərdi
+C01733,26,7,281.7,2,1,1,211,Hibernating,mingecevir,Maaş kartı
+C01734,141,59,5084.55,1,5,5,155,Can't Lose Them,baki,Maaş kartı
+C01735,137,40,1782.86,1,4,4,144,At Risk,lenkeran,Maaş kartı
+C01736,26,8,272.98,2,1,1,211,Hibernating,mingecevir,Fərdi
+C01738,6,130,11128.52,4,5,5,455,Loyal Customers,baki,Fərdi
+C01739,251,6,296.92,1,1,2,112,Hibernating,sumqayit,Maaş kartı
+C01740,142,31,1212.1200000000001,1,3,3,133,At Risk,mingecevir,Maaş kartı
+C01741,9,69,3820.81,3,5,5,355,Loyal Customers,baki,Maaş kartı
+C01742,13,8,333.11,3,1,2,312,About to Sleep,baki,Maaş kartı
+C01743,54,9,681.83,2,2,2,222,Hibernating,baki,Maaş kartı
+C01744,13,23,1269.0900000000001,3,3,3,333,Need Attention,sirvan,Maaş kartı
+C01745,2,52,2433.55,5,4,4,544,Champions,gence,Fərdi
+C01746,24,29,1321.25,3,3,3,333,Need Attention,gence,Maaş kartı
+C01747,5,26,832.14,4,3,3,433,Potential Loyalists,mingecevir,Fərdi
+C01748,34,19,935.48,2,3,3,233,At Risk,sumqayit,Maaş kartı
+C01749,13,22,602.98,3,3,2,332,Need Attention,baki,Maaş kartı
+C01750,260,5,123.55,1,1,1,111,Hibernating,baki,Fərdi
+C01751,24,25,706.76,3,3,2,332,Need Attention,gence,Maaş kartı
+C01752,2,125,7697.31,5,5,5,555,Champions,baki,Fərdi
+C01753,103,26,1041.35,2,3,3,233,At Risk,seki,Maaş kartı
+C01754,2,31,829.11,5,3,3,533,Potential Loyalists,lenkeran,Maaş kartı
+C01755,17,21,545.84,3,3,2,332,Need Attention,baki,Fərdi
+C01756,6,48,2072.48,4,4,4,444,Loyal Customers,sumqayit,Maaş kartı
+C01758,5,9,275.13,4,2,1,421,Potential Loyalists,sirvan,Maaş kartı
+C01759,1,125,5841.88,5,5,5,555,Champions,seki,Maaş kartı
+C01760,1,19,440.58,5,3,2,532,Potential Loyalists,seki,Maaş kartı
+C01761,2,7,195.78,5,1,1,511,New Customers,baki,Maaş kartı
+C01762,3,135,8591.62,4,5,5,455,Loyal Customers,baki,Premium
+C01763,68,88,3617.15,2,5,5,255,Can't Lose Them,baki,Fərdi
+C01764,178,18,1231.74,1,2,3,123,Hibernating,baki,Premium
+C01765,16,33,2533.93,3,4,4,344,Loyal Customers,baki,Premium
+C01766,29,44,2726.27,2,4,5,245,At Risk,baki,Fərdi
+C01767,157,32,1067.9,1,4,3,143,At Risk,sirvan,Premium
+C01768,5,110,14859.119999999999,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01769,37,12,338.95,2,2,2,222,Hibernating,baki,Maaş kartı
+C01770,198,4,91.09,1,1,1,111,Hibernating,lenkeran,Maaş kartı
+C01771,263,5,178.5,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C01772,6,103,7260.01,4,5,5,455,Loyal Customers,mingecevir,Maaş kartı
+C01773,52,20,676.25,2,3,2,232,At Risk,gence,Fərdi
+C01774,9,17,873.27,3,2,3,323,About to Sleep,seki,Maaş kartı
+C01775,43,28,1413.83,2,3,3,233,At Risk,gence,Fərdi
+C01776,197,8,435.89,1,1,2,112,Hibernating,sumqayit,Fərdi
+C01777,25,33,1832.38,2,4,4,244,At Risk,gence,Maaş kartı
+C01778,1,4,208.67,5,1,1,511,New Customers,baki,Maaş kartı
+C01780,105,45,3465.99,2,4,5,245,At Risk,baki,Fərdi
+C01781,4,100,6207.5,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01782,92,44,1843.73,2,4,4,244,At Risk,mingecevir,Fərdi
+C01783,76,37,1220.1399999999999,2,4,3,243,At Risk,baki,Fərdi
+C01784,14,7,205.42,3,1,1,311,About to Sleep,baki,Fərdi
+C01785,3,52,2789.33,4,4,5,445,Loyal Customers,baki,Fərdi
+C01786,2,37,1618.01,5,4,4,544,Champions,lenkeran,Fərdi
+C01787,14,13,726.04,3,2,2,322,About to Sleep,baki,Fərdi
+C01788,114,20,531.04,2,3,2,232,At Risk,gence,Fərdi
+C01789,2,18,400.24,5,2,2,522,Potential Loyalists,lenkeran,Maaş kartı
+C01790,9,63,8068.17,3,5,5,355,Loyal Customers,baki,Fərdi
+C01791,1,56,2462.62,5,5,4,554,Champions,mingecevir,Maaş kartı
+C01792,3,8,424.63,4,1,2,412,Promising,baki,Fərdi
+C01793,288,2,141.68,1,1,1,111,Hibernating,baki,Maaş kartı
+C01794,7,24,795.27,4,3,3,433,Potential Loyalists,gence,Maaş kartı
+C01795,10,11,242.21999999999997,3,2,1,321,About to Sleep,seki,Fərdi
+C01796,92,50,2259.5099999999998,2,4,4,244,At Risk,baki,Maaş kartı
+C01797,5,115,9110.71,4,5,5,455,Loyal Customers,sumqayit,Fərdi
+C01798,15,61,4294.1,3,5,5,355,Loyal Customers,baki,Fərdi
+C01799,2,29,1325.03,5,3,3,533,Potential Loyalists,sumqayit,Fərdi
+C01800,319,1,13.58,1,1,1,111,Hibernating,sumqayit,Fərdi
+C01801,1,39,1580.55,5,4,4,544,Champions,sumqayit,Maaş kartı
+C01802,3,60,2858.92,4,5,5,455,Loyal Customers,sumqayit,Maaş kartı
+C01803,89,102,4714.44,2,5,5,255,Can't Lose Them,baki,Fərdi
+C01804,10,36,488.38,3,4,2,342,Loyal Customers,gence,Maaş kartı
+C01805,8,27,997.25,4,3,3,433,Potential Loyalists,gence,Maaş kartı
+C01806,7,67,3656.66,4,5,5,455,Loyal Customers,gence,Fərdi
+C01807,4,50,2418.37,4,4,4,444,Loyal Customers,baki,Premium
+C01808,248,3,71.28999999999999,1,1,1,111,Hibernating,baki,Fərdi
+C01809,3,62,3202.56,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01810,149,30,1543.97,1,3,4,134,At Risk,baki,Maaş kartı
+C01811,35,20,482.19,2,3,2,232,At Risk,baki,Fərdi
+C01812,1,14,750.1,5,2,3,523,Potential Loyalists,baki,Fərdi
+C01813,2,5,37.66,5,1,1,511,New Customers,mingecevir,Maaş kartı
+C01814,11,18,400.02,3,2,2,322,About to Sleep,baki,Fərdi
+C01815,135,24,628.03,1,3,2,132,At Risk,lenkeran,Maaş kartı
+C01816,3,101,4725.38,4,5,5,455,Loyal Customers,sumqayit,Maaş kartı
+C01817,6,18,1707.64,4,2,4,424,Potential Loyalists,mingecevir,Premium
+C01818,13,4,199.02,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01819,1,49,3284.57,5,4,5,545,Champions,baki,Maaş kartı
+C01821,81,20,828.11,2,3,3,233,At Risk,seki,Premium
+C01823,38,11,594.3,2,2,2,222,Hibernating,sumqayit,Fərdi
+C01824,1,183,13814.83,5,5,5,555,Champions,sumqayit,Maaş kartı
+C01825,9,25,1304.01,3,3,3,333,Need Attention,gence,Fərdi
+C01826,316,5,112.88,1,1,1,111,Hibernating,baki,Maaş kartı
+C01827,63,19,950.15,2,3,3,233,At Risk,baki,Maaş kartı
+C01828,8,54,3635.94,4,5,5,455,Loyal Customers,baki,Maaş kartı
+C01829,6,33,1199.79,4,4,3,443,Loyal Customers,seki,Maaş kartı
+C01830,15,4,92.39,3,1,1,311,About to Sleep,baki,Maaş kartı
+C01831,5,52,3779.94,4,4,5,445,Loyal Customers,baki,Premium
+C01832,51,6,126.44999999999999,2,1,1,211,Hibernating,sirvan,Fərdi
+C01833,4,30,1520.47,4,3,4,434,Potential Loyalists,baki,Maaş kartı
+C01834,121,32,1462.3,1,4,4,144,At Risk,baki,Maaş kartı
+C01835,1,1,42.68,5,1,1,511,New Customers,baki,Fərdi
+C01836,21,75,5647.7,3,5,5,355,Loyal Customers,baki,Premium
+C01837,17,36,1698.3400000000001,3,4,4,344,Loyal Customers,baki,Fərdi
+C01838,211,10,441.24,1,2,2,122,Hibernating,baki,Fərdi
+C01840,248,16,486.45,1,2,2,122,Hibernating,gence,Fərdi
+C01841,8,51,1789.48,4,4,4,444,Loyal Customers,baki,Fərdi
+C01842,36,10,306.12,2,2,2,222,Hibernating,sumqayit,Maaş kartı
+C01843,6,52,2238.6,4,4,4,444,Loyal Customers,baki,Fərdi
+C01844,3,146,13482.61,4,5,5,455,Loyal Customers,sirvan,Maaş kartı
+C01845,55,8,578.37,2,1,2,212,Hibernating,baki,Fərdi
+C01846,1,116,5180.93,5,5,5,555,Champions,sumqayit,Premium
+C01847,29,16,690.73,2,2,2,222,Hibernating,baki,Premium
+C01848,2,55,2156.41,5,5,4,554,Champions,gence,Fərdi
+C01849,2,46,1894.78,5,4,4,544,Champions,baki,Maaş kartı
+C01850,51,23,1206.43,2,3,3,233,At Risk,mingecevir,Fərdi
+C01851,40,13,593.41,2,2,2,222,Hibernating,baki,Fərdi
+C01852,6,17,360.59,4,2,2,422,Potential Loyalists,seki,Fərdi
+C01853,9,19,1674.96,3,3,4,334,Need Attention,baki,Fərdi
+C01854,17,8,447.45,3,1,2,312,About to Sleep,mingecevir,Fərdi
+C01855,16,9,106.37,3,2,1,321,About to Sleep,lenkeran,Fərdi
+C01856,291,1,17.27,1,1,1,111,Hibernating,sirvan,Fərdi
+C01857,2,85,5264.18,5,5,5,555,Champions,baki,Maaş kartı
+C01858,53,9,604.31,2,2,2,222,Hibernating,baki,Fərdi
+C01859,14,13,352.83,3,2,2,322,About to Sleep,baki,Maaş kartı
+C01860,188,10,231.81,1,2,1,121,Hibernating,baki,Premium
+C01862,4,112,7884.72,4,5,5,455,Loyal Customers,sirvan,Maaş kartı
+C01863,127,56,1947.01,1,5,4,154,Can't Lose Them,sirvan,Maaş kartı
+C01864,4,7,412.62,4,1,2,412,Promising,sumqayit,Maaş kartı
+C01865,21,36,816.77,3,4,3,343,Loyal Customers,gence,Fərdi
+C01866,4,77,2823.12,4,5,5,455,Loyal Customers,lenkeran,Maaş kartı
+C01868,148,6,274.86,1,1,1,111,Hibernating,baki,Fərdi
+C01869,8,15,360.51,4,2,2,422,Potential Loyalists,sumqayit,Fərdi
+C01870,253,17,850.55,1,2,3,123,Hibernating,lenkeran,Fərdi
+C01871,1,84,11172.19,5,5,5,555,Champions,baki,Maaş kartı
+C01873,3,16,452.82,4,2,2,422,Potential Loyalists,sirvan,Maaş kartı
+C01874,273,3,67.84,1,1,1,111,Hibernating,sirvan,Maaş kartı
+C01875,7,62,4293.01,4,5,5,455,Loyal Customers,seki,Premium
+C01876,4,80,5569.17,4,5,5,455,Loyal Customers,mingecevir,Maaş kartı
+C01877,2,230,19006.87,5,5,5,555,Champions,baki,Maaş kartı
+C01878,2,57,2780.37,5,5,5,555,Champions,baki,Premium
+C01879,124,23,844.1,1,3,3,133,At Risk,sumqayit,Fərdi
+C01880,1,8,252.84,5,1,1,511,New Customers,sumqayit,Maaş kartı
+C01881,25,13,450.14,2,2,2,222,Hibernating,baki,Maaş kartı
+C01882,345,1,8.19,1,1,1,111,Hibernating,gence,Maaş kartı
+C01883,2,70,3493.75,5,5,5,555,Champions,baki,Maaş kartı
+C01884,10,98,5860.05,3,5,5,355,Loyal Customers,mingecevir,Maaş kartı
+C01885,30,17,459.24,2,2,2,222,Hibernating,baki,Premium
+C01886,268,10,146.52,1,2,1,121,Hibernating,baki,Maaş kartı
+C01887,2,185,16789.26,5,5,5,555,Champions,baki,Premium
+C01888,3,29,1047.25,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01889,2,174,8267.45,5,5,5,555,Champions,lenkeran,Fərdi
+C01890,1,149,11920.98,5,5,5,555,Champions,baki,Premium
+C01891,149,31,1609.05,1,3,4,134,At Risk,baki,Fərdi
+C01892,289,4,33.25,1,1,1,111,Hibernating,mingecevir,Fərdi
+C01893,5,55,2291.7,4,5,4,454,Loyal Customers,sumqayit,Maaş kartı
+C01894,7,26,1121.8899999999999,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01895,304,8,282.15,1,1,1,111,Hibernating,baki,Maaş kartı
+C01897,6,66,5162.02,4,5,5,455,Loyal Customers,gence,Fərdi
+C01898,4,47,1835.96,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C01899,15,28,2245.44,3,3,4,334,Need Attention,baki,Maaş kartı
+C01900,3,25,935.15,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01901,349,1,8.4,1,1,1,111,Hibernating,sumqayit,Maaş kartı
+C01902,1,6,204.96,5,1,1,511,New Customers,baki,Maaş kartı
+C01903,9,53,1446.82,3,5,4,354,Loyal Customers,lenkeran,Fərdi
+C01904,243,6,138.45999999999998,1,1,1,111,Hibernating,baki,Fərdi
+C01905,9,21,814.39,3,3,3,333,Need Attention,sumqayit,Premium
+C01906,156,37,1687.3400000000001,1,4,4,144,At Risk,baki,Maaş kartı
+C01907,101,52,2723.12,2,4,5,245,At Risk,baki,Maaş kartı
+C01908,24,20,837.75,3,3,3,333,Need Attention,baki,Maaş kartı
+C01909,108,55,3356.52,2,5,5,255,Can't Lose Them,lenkeran,Maaş kartı
+C01910,20,13,297.1,3,2,2,322,About to Sleep,seki,Maaş kartı
+C01911,13,59,2236.5,3,5,4,354,Loyal Customers,baki,Fərdi
+C01912,204,12,594.9,1,2,2,122,Hibernating,baki,Fərdi
+C01913,103,33,612.6800000000001,2,4,2,242,At Risk,seki,Fərdi
+C01914,2,53,2597.1,5,5,4,554,Champions,sumqayit,Maaş kartı
+C01915,1,80,7224.68,5,5,5,555,Champions,baki,Fərdi
+C01916,9,29,2986.32,3,3,5,335,Need Attention,baki,Fərdi
+C01917,134,67,3269.54,1,5,5,155,Can't Lose Them,gence,Fərdi
+C01918,98,13,668.67,2,2,2,222,Hibernating,gence,Fərdi
+C01919,42,17,770.29,2,2,3,223,Hibernating,sumqayit,Fərdi
+C01920,9,88,7243.87,3,5,5,355,Loyal Customers,sirvan,Maaş kartı
+C01921,148,41,3108.03,1,4,5,145,At Risk,baki,Fərdi
+C01922,6,3,228.65,4,1,1,411,Promising,baki,Maaş kartı
+C01923,1,103,3297.85,5,5,5,555,Champions,baki,Fərdi
+C01924,12,41,2464.52,3,4,4,344,Loyal Customers,baki,Maaş kartı
+C01925,6,20,1308.8,4,3,3,433,Potential Loyalists,baki,Maaş kartı
+C01926,2,6,284.09000000000003,5,1,1,511,New Customers,baki,Maaş kartı
+C01927,10,3,125.64,3,1,1,311,About to Sleep,baki,Premium
+C01928,14,41,2657.14,3,4,4,344,Loyal Customers,gence,Maaş kartı
+C01929,9,24,1195.63,3,3,3,333,Need Attention,baki,Fərdi
+C01930,20,25,1221.67,3,3,3,333,Need Attention,baki,Maaş kartı
+C01931,128,39,1884.8600000000001,1,4,4,144,At Risk,gence,Maaş kartı
+C01932,4,4,137.67000000000002,4,1,1,411,Promising,sumqayit,Maaş kartı
+C01933,18,18,946.14,3,2,3,323,About to Sleep,mingecevir,Maaş kartı
+C01934,14,29,677.37,3,3,2,332,Need Attention,lenkeran,Fərdi
+C01935,1,39,1930.29,5,4,4,544,Champions,gence,Fərdi
+C01936,6,18,1006.5,4,2,3,423,Potential Loyalists,baki,Premium
+C01937,21,7,331.15999999999997,3,1,2,312,About to Sleep,baki,Maaş kartı
+C01938,22,46,1847.55,3,4,4,344,Loyal Customers,sumqayit,Premium
+C01939,2,34,1936.1100000000001,5,4,4,544,Champions,baki,Fərdi
+C01940,310,1,49.23,1,1,1,111,Hibernating,baki,Fərdi
+C01941,333,4,76.94,1,1,1,111,Hibernating,baki,Fərdi
+C01942,4,95,9561.03,4,5,5,455,Loyal Customers,baki,Fərdi
+C01943,2,28,1532.9,5,3,4,534,Potential Loyalists,baki,Fərdi
+C01944,7,20,828.92,4,3,3,433,Potential Loyalists,baki,Fərdi
+C01945,20,22,716.37,3,3,2,332,Need Attention,lenkeran,Fərdi
+C01946,83,48,2064.18,2,4,4,244,At Risk,seki,Maaş kartı
+C01947,1,70,4455.37,5,5,5,555,Champions,baki,Premium
+C01948,13,23,1303.22,3,3,3,333,Need Attention,seki,Maaş kartı
+C01949,108,24,1192.29,2,3,3,233,At Risk,baki,Premium
+C01950,250,6,104.7,1,1,1,111,Hibernating,seki,Fərdi
+C01951,13,40,868.28,3,4,3,343,Loyal Customers,sirvan,Maaş kartı
+C01952,2,26,1180.12,5,3,3,533,Potential Loyalists,baki,Maaş kartı
+C01953,8,10,439.09,4,2,2,422,Potential Loyalists,mingecevir,Fərdi
+C01954,132,28,1583.01,1,3,4,134,At Risk,sirvan,Maaş kartı
+C01955,1,25,526.77,5,3,2,532,Potential Loyalists,seki,Fərdi
+C01957,5,7,258.18,4,1,1,411,Promising,sumqayit,Fərdi
+C01958,42,15,396.34000000000003,2,2,2,222,Hibernating,baki,Fərdi
+C01959,2,52,2356.35,5,4,4,544,Champions,lenkeran,Maaş kartı
+C01961,15,28,1704.55,3,3,4,334,Need Attention,sumqayit,Fərdi
+C01962,2,85,6143.3099999999995,5,5,5,555,Champions,baki,Maaş kartı
+C01963,64,27,1252.77,2,3,3,233,At Risk,sumqayit,Maaş kartı
+C01964,4,5,177.70000000000002,4,1,1,411,Promising,baki,Fərdi
+C01965,131,6,352.86,1,1,2,112,Hibernating,gence,Maaş kartı
+C01966,57,23,1220.92,2,3,3,233,At Risk,baki,Maaş kartı
+C01967,5,83,6055.5,4,5,5,455,Loyal Customers,gence,Maaş kartı
+C01968,6,22,1014.44,4,3,3,433,Potential Loyalists,lenkeran,Maaş kartı
+C01969,125,36,1326.35,1,4,3,143,At Risk,baki,Fərdi
+C01970,110,24,1383.97,2,3,3,233,At Risk,baki,Maaş kartı
+C01971,2,23,660.24,5,3,2,532,Potential Loyalists,baki,Maaş kartı
+C01972,7,93,3297.27,4,5,5,455,Loyal Customers,sirvan,Maaş kartı
+C01973,8,1,5.46,4,1,1,411,Promising,gence,Fərdi
+C01974,147,22,1173.77,1,3,3,133,At Risk,baki,Maaş kartı
+C01975,8,78,5330.11,4,5,5,455,Loyal Customers,baki,Premium
+C01976,1,37,1540.36,5,4,4,544,Champions,baki,Fərdi
+C01977,29,16,1014.69,2,2,3,223,Hibernating,baki,Maaş kartı
+C01978,3,23,1075.06,4,3,3,433,Potential Loyalists,sirvan,Fərdi
+C01980,162,22,1345.98,1,3,3,133,At Risk,baki,Maaş kartı
+C01981,1,64,2137.36,5,5,4,554,Champions,lenkeran,Maaş kartı
+C01982,16,40,2472.29,3,4,4,344,Loyal Customers,baki,Fərdi
+C01983,16,25,1268.73,3,3,3,333,Need Attention,lenkeran,Maaş kartı
+C01984,262,12,389.59000000000003,1,2,2,122,Hibernating,baki,Maaş kartı
+C01985,9,46,1884.4,3,4,4,344,Loyal Customers,sumqayit,Maaş kartı
+C01986,78,26,1002.9399999999999,2,3,3,233,At Risk,seki,Maaş kartı
+C01987,18,14,549.79,3,2,2,322,About to Sleep,baki,Fərdi
+C01988,3,16,530.63,4,2,2,422,Potential Loyalists,gence,Fərdi
+C01989,17,6,156.3,3,1,1,311,About to Sleep,sirvan,Maaş kartı
+C01990,261,9,429.77,1,2,2,122,Hibernating,baki,Maaş kartı
+C01991,5,37,1985.03,4,4,4,444,Loyal Customers,baki,Maaş kartı
+C01992,39,55,3018.1800000000003,2,5,5,255,Can't Lose Them,gence,Fərdi
+C01993,112,27,801.57,2,3,3,233,At Risk,baki,Maaş kartı
+C01994,4,42,2757.3,4,4,5,445,Loyal Customers,baki,Maaş kartı
+C01995,335,1,21.73,1,1,1,111,Hibernating,baki,Fərdi
+C01996,39,12,466.5,2,2,2,222,Hibernating,mingecevir,Fərdi
+C01997,6,34,1100.32,4,4,3,443,Loyal Customers,baki,Maaş kartı
+C01998,1,104,6025.43,5,5,5,555,Champions,baki,Maaş kartı
+C01999,299,5,93.53,1,1,1,111,Hibernating,lenkeran,Fərdi
+C02000,22,13,740.45,3,2,3,323,About to Sleep,sumqayit,Fərdi
